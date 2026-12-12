@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="ShapeAppearance.Aayu.Circle" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <style name="Widget.Aayu.CircleImage" parent="">
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.Aayu.Circle</item>
+        <item name="strokeWidth">3dp</item>
+        <item name="strokeColor">@color/green_light</item>
+        <item name="android:scaleType">centerCrop</item>
+    </style>
+
+    <style name="Widget.Aayu.HeroButton" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/white</item>
+        <item name="android:textColor">@color/green_dark</item>
+        <item name="cornerRadius">26dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:paddingStart">20dp</item>
+        <item name="android:paddingEnd">20dp</item>
+        <item name="android:minHeight">46dp</item>
+    </style>
+
+    <style name="Widget.Aayu.OutlineButton" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="strokeColor">@color/green_light</item>
+        <item name="android:textColor">@color/green_dark</item>
+        <item name="cornerRadius">26dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+</resources>

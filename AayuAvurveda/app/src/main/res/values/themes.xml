@@ -1,5 +1,5 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <style name="Theme.AayuAvurveda" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+    <style name="Theme.AayuAvurveda" parent="Theme.MaterialComponents.Light.NoActionBar">
         <item name="colorPrimary">@color/green_primary</item>
         <item name="colorPrimaryVariant">@color/green_dark</item>
         <item name="colorOnPrimary">@color/white</item>
@@ -7,6 +7,29 @@
         <item name="colorSecondaryVariant">@color/earth_accent</item>
         <item name="colorOnSecondary">@color/white</item>
         <item name="android:statusBarColor">@color/green_dark</item>
+        <item name="android:navigationBarColor">@color/white</item>
+        <item name="android:windowLightNavigationBar">true</item>
         <item name="android:windowBackground">@color/leaf_bg</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+
+    <style name="Theme.AayuAvurveda.Splash" parent="Theme.AayuAvurveda">
+        <item name="android:statusBarColor">@color/green_dark</item>
+        <item name="android:windowBackground">@color/leaf_bg</item>
+    </style>
+
+    <style name="TextAppearance.Aayu.Headline" parent="TextAppearance.MaterialComponents.Headline5">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextAppearance.Aayu.Title" parent="TextAppearance.MaterialComponents.Subtitle1">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextAppearance.Aayu.Body" parent="TextAppearance.MaterialComponents.Body2">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:lineSpacingMultiplier">1.35</item>
     </style>
 </resources>

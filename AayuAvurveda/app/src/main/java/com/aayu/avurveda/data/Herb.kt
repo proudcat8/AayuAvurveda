@@ -6,5 +6,9 @@ data class Herb(
     val shortDescription: String,
     val benefits: List<String>,
     val usage: String,
-    val emoji: String
+    val safety: String,
+    val emoji: String,
+    val category: String,
+    val doshaEffect: String,
+    val isFeatured: Boolean = false
 )

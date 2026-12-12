@@ -1,138 +1,314 @@
 package com.aayu.avurveda.data
 
 object HerbRepository {
+
+    const val CATEGORY_ALL = "All"
+    const val CATEGORY_FAVORITES = "Favorites"
+
+    val categories = listOf(
+        CATEGORY_ALL,
+        "Immunity",
+        "Digestion",
+        "Stress & Sleep",
+        "Skin & Hair",
+        "Respiratory",
+        "Vitality",
+        "Heart"
+    )
+
     val herbs: List<Herb> = listOf(
         Herb(
-            name = "Tulsi (Holy Basil)",
+            name = "Tulsi",
             scientificName = "Ocimum tenuiflorum",
             shortDescription = "The queen of herbs, revered for immunity and respiratory health.",
             benefits = listOf(
-                "Boosts immunity and fights infections",
-                "Supports respiratory health and relieves cough",
-                "Reduces stress and promotes mental clarity",
-                "Rich in antioxidants"
+                "Boosts immunity and helps the body fight infections",
+                "Supports clear breathing and soothes coughs and colds",
+                "Acts as an adaptogen to reduce everyday stress",
+                "Rich in antioxidants and supports mental clarity"
             ),
-            usage = "Chew 2-3 fresh leaves daily on an empty stomach, or brew as a warm tulsi tea. Can also be taken as juice with honey.",
-            emoji = "🌿"
+            usage = "Chew 2–3 fresh leaves daily on an empty stomach, or brew 5–6 leaves in a cup of hot water for tulsi tea. Add honey once the tea has cooled slightly.",
+            safety = "Generally safe for daily use. Avoid concentrated supplements during pregnancy or if you take blood-thinning medication — consult a practitioner.",
+            emoji = "🌿",
+            category = "Immunity",
+            doshaEffect = "Balances Kapha and Vata; may increase Pitta in large amounts.",
+            isFeatured = true
         ),
         Herb(
             name = "Ashwagandha",
             scientificName = "Withania somnifera",
-            shortDescription = "A powerful adaptogen that helps the body manage stress.",
+            shortDescription = "A powerful adaptogen that helps the body manage stress and fatigue.",
             benefits = listOf(
-                "Reduces stress and anxiety",
-                "Improves energy and stamina",
-                "Supports healthy sleep",
-                "Enhances strength and vitality"
+                "Reduces stress and supports a calmer nervous system",
+                "Improves energy, stamina and resilience",
+                "Promotes deeper, more restful sleep",
+                "Supports strength, muscle recovery and vitality"
             ),
-            usage = "Take 1/2 teaspoon of ashwagandha powder with warm milk before bedtime, or as directed by an Ayurvedic practitioner.",
-            emoji = "🌱"
+            usage = "Take ½ teaspoon of ashwagandha powder with warm milk before bed, or use a standardised capsule as directed. A little ghee and honey can be added.",
+            safety = "Avoid during pregnancy. May interact with thyroid medication, sedatives and blood-pressure medicine. Pause if you notice digestive discomfort.",
+            emoji = "🌱",
+            category = "Stress & Sleep",
+            doshaEffect = "Best for Vata; can increase Kapha and Pitta if taken in excess.",
+            isFeatured = true
         ),
         Herb(
-            name = "Turmeric (Haldi)",
+            name = "Turmeric",
             scientificName = "Curcuma longa",
-            shortDescription = "Golden spice with strong anti-inflammatory properties.",
+            shortDescription = "The golden spice with strong anti-inflammatory and antioxidant properties.",
             benefits = listOf(
-                "Powerful anti-inflammatory and antioxidant",
-                "Supports joint health",
-                "Aids digestion and liver function",
-                "Promotes healthy skin"
+                "Powerful anti-inflammatory and antioxidant support",
+                "Supports joint comfort and mobility",
+                "Aids digestion and healthy liver function",
+                "Promotes clear, glowing skin"
             ),
-            usage = "Add 1/2 teaspoon to warm milk (golden milk) or include in daily cooking. Combine with a pinch of black pepper for better absorption.",
-            emoji = "🟡"
+            usage = "Add ½ teaspoon to warm milk with a pinch of black pepper for golden milk, or include it in daily cooking. Pair with a little fat for better absorption.",
+            safety = "Avoid high-dose supplements if you have gallstones or take blood thinners. Culinary amounts are generally well tolerated.",
+            emoji = "🟡",
+            category = "Immunity",
+            doshaEffect = "Pacifies Kapha and Vata; can be warming for Pitta.",
+            isFeatured = true
         ),
         Herb(
-            name = "Amla (Indian Gooseberry)",
+            name = "Amla",
             scientificName = "Phyllanthus emblica",
-            shortDescription = "A vitamin C powerhouse for rejuvenation and immunity.",
+            shortDescription = "A vitamin C powerhouse for immunity, hair and graceful ageing.",
             benefits = listOf(
-                "Extremely rich in Vitamin C",
-                "Strengthens hair and improves skin",
-                "Supports digestion and metabolism",
+                "Exceptionally rich in vitamin C and antioxidants",
+                "Strengthens hair and supports healthy skin",
+                "Supports digestion and nutrient absorption",
                 "Boosts immunity and eye health"
             ),
-            usage = "Consume fresh amla, amla juice (20ml diluted in water) in the morning, or 1 teaspoon amla powder with honey.",
-            emoji = "🍈"
+            usage = "Enjoy one fresh amla, 20 ml amla juice diluted in water in the morning, or 1 teaspoon amla powder with honey.",
+            safety = "Avoid taking amla supplements close to blood-thinning medication. Very high doses may cause digestive upset.",
+            emoji = "🍈",
+            category = "Immunity",
+            doshaEffect = "Balances all three doshas; especially supportive for Pitta.",
+            isFeatured = true
         ),
         Herb(
             name = "Neem",
             scientificName = "Azadirachta indica",
-            shortDescription = "A natural purifier known for skin and blood cleansing.",
+            shortDescription = "A natural purifier known for skin, blood and oral care.",
             benefits = listOf(
-                "Purifies blood and supports clear skin",
-                "Natural antibacterial and antifungal properties",
-                "Supports oral health",
+                "Purifies the blood and supports clear skin",
+                "Naturally antibacterial and antifungal",
+                "Supports healthy gums and oral hygiene",
                 "Helps maintain healthy blood sugar levels"
             ),
-            usage = "Use neem leaves in bath water, apply neem paste on skin, or take neem capsules as advised. Neem twigs can be used for oral care.",
-            emoji = "🍃"
+            usage = "Use neem leaves in bath water, apply a neem paste to the skin, or use a soft neem twig for brushing. Supplements should be taken short-term and under guidance.",
+            safety = "Avoid during pregnancy and while trying to conceive. Do not give neem oil to children orally. Consult a practitioner before using supplements.",
+            emoji = "🍃",
+            category = "Skin & Hair",
+            doshaEffect = "Reduces Pitta and Kapha; can be drying for Vata.",
+            isFeatured = false
         ),
         Herb(
-            name = "Ginger (Adrak)",
+            name = "Ginger",
             scientificName = "Zingiber officinale",
-            shortDescription = "A warming herb that kindles digestion and relieves nausea.",
+            shortDescription = "A warming kitchen herb that kindles digestion and eases nausea.",
             benefits = listOf(
-                "Improves digestion and appetite",
-                "Relieves nausea and cold symptoms",
-                "Reduces inflammation",
-                "Supports circulation and warmth"
+                "Improves digestion and stimulates appetite",
+                "Relieves nausea, motion sickness and cold symptoms",
+                "Reduces inflammation and supports circulation",
+                "Adds warmth and comfort on cool days"
             ),
-            usage = "Sip fresh ginger tea with honey and lemon, or add grated ginger to meals and herbal decoctions.",
-            emoji = "🫚"
+            usage = "Sip fresh ginger tea with honey and lemon, or add grated ginger to dals, vegetables and herbal decoctions. A thin slice with rock salt before meals kindles agni.",
+            safety = "Use moderately if you have acid reflux or a Pitta imbalance. High doses may interact with blood thinners.",
+            emoji = "🫚",
+            category = "Digestion",
+            doshaEffect = "Balances Vata and Kapha; can aggravate Pitta.",
+            isFeatured = true
         ),
         Herb(
             name = "Brahmi",
             scientificName = "Bacopa monnieri",
-            shortDescription = "A renowned brain tonic for memory and calmness.",
+            shortDescription = "A renowned brain tonic for memory, focus and calmness.",
             benefits = listOf(
-                "Enhances memory and concentration",
+                "Enhances memory, focus and concentration",
                 "Calms the mind and reduces anxiety",
-                "Supports nervous system health",
-                "Promotes restful sleep"
+                "Supports nervous-system health",
+                "Promotes restful sleep and mental clarity"
             ),
-            usage = "Take brahmi powder (1/4 teaspoon) with warm water or ghee, or consume as brahmi tea. Use under guidance for best results.",
-            emoji = "🧠"
+            usage = "Take ¼ teaspoon of brahmi powder with warm water or a little ghee, or drink as a light tea. It can also be massaged into the scalp with coconut oil.",
+            safety = "May cause mild digestive upset at high doses. Avoid excessive use during pregnancy. Discuss with a practitioner if you take medication for anxiety or thyroid.",
+            emoji = "🧠",
+            category = "Stress & Sleep",
+            doshaEffect = "Pacifies Pitta and Kapha; best for Vata when paired with warming herbs.",
+            isFeatured = true
         ),
         Herb(
             name = "Triphala",
             scientificName = "Three-fruit blend",
-            shortDescription = "A classic Ayurvedic blend for gentle detox and digestion.",
+            shortDescription = "A classic Ayurvedic blend for gentle detox and digestive regularity.",
             benefits = listOf(
                 "Supports healthy digestion and regularity",
-                "Gentle detoxification",
-                "Rich in antioxidants",
+                "Provides gentle detoxification",
+                "Rich in vitamin C and polyphenols",
                 "Supports eye and skin health"
             ),
-            usage = "Take 1/2 teaspoon triphala powder with warm water before bed. It is commonly used as a gentle daily cleanser.",
-            emoji = "🌸"
+            usage = "Take ½ teaspoon of triphala powder with warm water before bed, or as capsules according to the label. Start with a small amount.",
+            safety = "Avoid during acute diarrhoea or pregnancy. Do not take for long periods without guidance. May interact with diabetes and blood-thinning medication.",
+            emoji = "🌸",
+            category = "Digestion",
+            doshaEffect = "Balances all three doshas, especially helpful for Kapha.",
+            isFeatured = false
         ),
         Herb(
             name = "Aloe Vera",
             scientificName = "Aloe barbadensis miller",
-            shortDescription = "A soothing plant for skin, digestion, and cooling.",
+            shortDescription = "A soothing plant for skin, digestion and cooling relief.",
             benefits = listOf(
-                "Soothes skin and supports healing",
+                "Soothes the skin and supports natural healing",
                 "Aids digestion and gut comfort",
-                "Cooling effect on the body",
-                "Supports hydration"
+                "Provides a cooling effect in summer",
+                "Helps maintain healthy hydration"
             ),
-            usage = "Apply fresh gel on skin for soothing. Consume 15-20ml aloe vera juice diluted in water on an empty stomach (occasionally, as advised).",
-            emoji = "🪴"
+            usage = "Apply fresh gel to minor burns and dry skin. For internal use, take 15–20 ml of food-grade aloe juice diluted in water occasionally, not daily.",
+            safety = "Latex from the leaf skin is a strong laxative — avoid it. Do not use aloe internally during pregnancy or if you have kidney problems.",
+            emoji = "🪴",
+            category = "Skin & Hair",
+            doshaEffect = "Cooling for Pitta; lubricating for Vata; may increase Kapha.",
+            isFeatured = false
         ),
         Herb(
-            name = "Cumin (Jeera)",
+            name = "Cumin",
             scientificName = "Cuminum cyminum",
-            shortDescription = "A common kitchen spice that supports digestion and metabolism.",
+            shortDescription = "A humble kitchen spice that supports digestion and metabolism.",
             benefits = listOf(
                 "Stimulates digestion and reduces bloating",
-                "Rich in iron",
-                "Supports metabolism",
-                "Adds warmth and flavor to food"
+                "Supports healthy metabolism",
+                "A good plant source of iron",
+                "Adds warm, earthy flavour to food"
             ),
-            usage = "Use in daily cooking, or drink jeera water (soak 1 tsp cumin overnight, boil and sip warm) in the morning.",
-            emoji = "🌾"
+            usage = "Temper whole cumin seeds in ghee at the start of cooking, or drink warm jeera water made from 1 teaspoon of soaked seeds.",
+            safety = "Generally safe in culinary amounts. Avoid medicinal doses during pregnancy without guidance.",
+            emoji = "🌾",
+            category = "Digestion",
+            doshaEffect = "Balances Vata and Kapha; can heat Pitta if overused.",
+            isFeatured = false
+        ),
+        Herb(
+            name = "Coriander",
+            scientificName = "Coriandrum sativum",
+            shortDescription = "A cooling digestive herb and gentle natural diuretic.",
+            benefits = listOf(
+                "Cools the body and calms excess heat",
+                "Supports digestion and reduces bloating",
+                "Helps maintain healthy blood sugar levels",
+                "Adds fresh flavour and aroma to meals"
+            ),
+            usage = "Use fresh leaves and ground seeds in cooking. For a cooling tea, steep 1 teaspoon of crushed coriander seeds in hot water.",
+            safety = "Generally safe in food amounts. Use moderate amounts during pregnancy and avoid concentrated seed extracts.",
+            emoji = "🌱",
+            category = "Digestion",
+            doshaEffect = "Pacifies Pitta; may be drying for Vata in excess.",
+            isFeatured = false
+        ),
+        Herb(
+            name = "Fennel",
+            scientificName = "Foeniculum vulgare",
+            shortDescription = "A gentle after-meal herb for freshness and comfortable digestion.",
+            benefits = listOf(
+                "Relieves bloating and gas after meals",
+                "Freshens the breath naturally",
+                "Supports digestion and gut comfort",
+                "Gentle enough for everyday use"
+            ),
+            usage = "Chew ½ teaspoon of fennel seeds after meals, or sip fennel tea between meals. Combine with cumin and coriander for a classic digestive tea.",
+            safety = "Generally safe. Avoid large amounts if you are allergic to celery or carrots, or during pregnancy without guidance.",
+            emoji = "🌿",
+            category = "Digestion",
+            doshaEffect = "Balances all three doshas; especially calming for Pitta.",
+            isFeatured = false
+        ),
+        Herb(
+            name = "Shatavari",
+            scientificName = "Asparagus racemosus",
+            shortDescription = "A nourishing tonic for vitality and women's wellness.",
+            benefits = listOf(
+                "Supports women's reproductive health",
+                "Nourishes and rejuvenates the body",
+                "Supports lactation when used under guidance",
+                "Calms the mind and supports healthy energy"
+            ),
+            usage = "Take ½ teaspoon of shatavari powder with warm milk at night, or use a standardised tablet as advised.",
+            safety = "Avoid if you are allergic to asparagus. Discuss with a practitioner if you have hormone-sensitive conditions or during pregnancy.",
+            emoji = "🌾",
+            category = "Vitality",
+            doshaEffect = "Pacifies Vata and Pitta; can increase Kapha.",
+            isFeatured = false
+        ),
+        Herb(
+            name = "Licorice",
+            scientificName = "Glycyrrhiza glabra",
+            shortDescription = "A sweet, soothing root for the throat and respiratory system.",
+            benefits = listOf(
+                "Soothes sore throats and coughs",
+                "Supports clear breathing",
+                "Aids digestion and comfort",
+                "Has a naturally sweet taste"
+            ),
+            usage = "Use as a tea (¼ teaspoon of root in hot water) or as directed in herbal blends. Do not use daily for long periods.",
+            safety = "Avoid if you have high blood pressure, heart disease, kidney problems or low potassium. Not for long-term or high-dose use without medical advice.",
+            emoji = "🍭",
+            category = "Respiratory",
+            doshaEffect = "Pacifies Vata and Pitta; may increase Kapha.",
+            isFeatured = false
+        ),
+        Herb(
+            name = "Cardamom",
+            scientificName = "Elettaria cardamomum",
+            shortDescription = "A fragrant spice that refreshes the breath and cools digestion.",
+            benefits = listOf(
+                "Supports digestion and reduces bloating",
+                "Freshens the breath",
+                "Pairs well with tea and warm milk",
+                "Adds a soothing aroma to meals"
+            ),
+            usage = "Crush 1–2 pods into tea, coffee or warm milk, or add to rice and desserts. Chew a pod after meals for freshness.",
+            safety = "Generally safe in culinary amounts. Avoid large medicinal doses during pregnancy without guidance.",
+            emoji = "🌰",
+            category = "Digestion",
+            doshaEffect = "Balances Kapha and Vata; gentle for Pitta.",
+            isFeatured = false
+        ),
+        Herb(
+            name = "Saffron",
+            scientificName = "Crocus sativus",
+            shortDescription = "A precious spice for mood, radiance and reproductive wellbeing.",
+            benefits = listOf(
+                "Supports a positive mood and emotional balance",
+                "Promotes healthy, radiant skin",
+                "Supports healthy circulation",
+                "Traditional tonic for reproductive health"
+            ),
+            usage = "Add 2–3 strands to warm milk or dessert. A little goes a long way. Avoid exceeding a small pinch per day.",
+            safety = "Avoid high doses during pregnancy. Saffron is potent — use only tiny amounts. Consult a practitioner before using it medicinally.",
+            emoji = "🌸",
+            category = "Vitality",
+            doshaEffect = "Balances all three doshas in small amounts; increases heat in excess.",
+            isFeatured = false
         )
     )
 
+    val featured: List<Herb> = herbs.filter { it.isFeatured }
+
     fun getByName(name: String): Herb? = herbs.find { it.name == name }
+
+    fun search(query: String, category: String = CATEGORY_ALL, favorites: Set<String> = emptySet()): List<Herb> {
+        val q = query.trim().lowercase()
+        return herbs.filter { herb ->
+            val matchesQuery = q.isEmpty() ||
+                herb.name.lowercase().contains(q) ||
+                herb.scientificName.lowercase().contains(q) ||
+                herb.shortDescription.lowercase().contains(q) ||
+                herb.benefits.any { it.lowercase().contains(q) }
+            val matchesCategory = when (category) {
+                CATEGORY_ALL -> true
+                CATEGORY_FAVORITES -> herb.name in favorites
+                else -> herb.category == category
+            }
+            matchesQuery && matchesCategory
+        }
+    }
 }

@@ -1,0 +1,28 @@
+# Signed artefacts and build output
+dist/
+*.apk
+*.aab
+
+# Release signing secrets — never commit these
+keystore/
+*.jks
+*.keystore
+keystore.properties
+
+# Gradle / Android local state
+.gradle/
+**/build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Editors and OS files
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Python (local tooling)
+__pycache__/
+*.pyc

@@ -8,6 +8,10 @@
 .externalNativeBuild
 .cxx
 local.properties
-app/build/
+**/build/
 *.apk
 *.aab
+*.jks
+*.keystore
+keystore.properties
+dist/

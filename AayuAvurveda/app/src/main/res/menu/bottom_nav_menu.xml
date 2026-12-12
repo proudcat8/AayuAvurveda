@@ -1,15 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <menu xmlns:android="http://schemas.android.com/apk/res/android">
     <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_home"
+        android:title="@string/nav_home" />
+    <item
         android:id="@+id/nav_herbs"
-        android:icon="@android:drawable/ic_menu_search"
+        android:icon="@drawable/ic_leaf"
         android:title="@string/nav_herbs" />
     <item
         android:id="@+id/nav_lifestyle"
-        android:icon="@android:drawable/ic_menu_my_calendar"
+        android:icon="@drawable/ic_sun"
         android:title="@string/nav_lifestyle" />
     <item
-        android:id="@+id/nav_tips"
-        android:icon="@android:drawable/ic_menu_info_details"
-        android:title="@string/nav_tips" />
+        android:id="@+id/nav_quiz"
+        android:icon="@drawable/ic_quiz"
+        android:title="@string/nav_quiz" />
 </menu>

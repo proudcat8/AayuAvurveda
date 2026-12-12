@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://proudcat8.github.io/AayuAvurveda/sitemap.xml

@@ -1,14 +1,30 @@
 <resources>
     <string name="app_name">Aayu Avurveda</string>
-    <string name="tagline">Ayurvedic herbs &amp; healthy living</string>
+    <string name="tagline">Ancient wisdom for modern living</string>
+    <string name="nav_home">Home</string>
     <string name="nav_herbs">Herbs</string>
     <string name="nav_lifestyle">Lifestyle</string>
-    <string name="nav_tips">Daily Tips</string>
-    <string name="search_hint">Search herbs...</string>
+    <string name="nav_quiz">Dosha</string>
+    <string name="search_hint">Search herbs, benefits…</string>
     <string name="benefits_label">Benefits</string>
     <string name="usage_label">How to use</string>
-    <string name="about_ayurveda">Ayurveda is an ancient Indian system of natural healing that promotes balance of mind, body, and spirit through herbs, diet, and mindful living.</string>
-    <string name="lifestyle_header">Healthy Lifestyle Guidelines</string>
-    <string name="daily_tip_header">Tip of the Day</string>
-    <string name="explore_herbs">Explore Healing Herbs</string>
+    <string name="safety_label">Good to know</string>
+    <string name="dosha_label">Dosha effect</string>
+    <string name="about_ayurveda">Ayurveda is an ancient Indian system of natural healing that promotes balance of mind, body and spirit through herbs, diet and mindful living.</string>
+    <string name="lifestyle_header">Daily rhythm</string>
+    <string name="daily_tip_header">Tip of the day</string>
+    <string name="explore_herbs">Explore healing herbs</string>
+    <string name="namaste">Namaste 🙏</string>
+    <string name="home_greeting">A little balance, every day</string>
+    <string name="home_subtitle">Explore time-honoured herbs and gentle daily rituals for a calmer, healthier you.</string>
+    <string name="quiz_cta">Discover your dosha</string>
+    <string name="quiz_card_title">What is your dosha?</string>
+    <string name="quiz_card_body">Ayurveda describes three mind-body types — Vata, Pitta and Kapha. Answer eight quick questions to find your balance.</string>
+    <string name="start_quiz">Start the quiz</string>
+    <string name="disclaimer_title">A gentle note</string>
+    <string name="disclaimer_body">Aayu Avurveda is an educational wellness guide, not medical advice. Herbs can interact with medicines and may not suit everyone. Please consult a qualified Ayurvedic practitioner or doctor before making changes, especially during pregnancy or if you have a health condition.</string>
+    <string name="share_herb">Share this herb</string>
+    <string name="favorite">Save</string>
+    <string name="favorites">Favorites</string>
+    <string name="empty_herbs">No herbs match your search yet.\nTry another word or category.</string>
 </resources>
