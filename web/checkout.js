@@ -219,7 +219,7 @@
               <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
               Direct UPI · no card details · no gateway
             </p>
-            ${!canOrder ? `<p class="payment-help">Checkout is not open yet — the shop needs to add a UPI ID or WhatsApp number in the admin panel. Please check back soon.</p>` : ""}
+            ${!canOrder ? `<p class="payment-help">Checkout is not open yet — the shop is finishing its payment setup. Please check back soon.</p>` : ""}
           </aside>
         </div>
       </form>`;
