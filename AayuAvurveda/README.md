@@ -6,78 +6,63 @@
 
 **Ancient wisdom. Everyday balance.**
 
-A calm, free Android companion for Ayurvedic herbs, daily rituals and dosha wisdom.
+A small, native shell around the live Aayu Avurveda apothecary.
 
-[![Download APK](https://img.shields.io/badge/Download_APK-v1.1.0-2e7d32?style=for-the-badge&logo=android&logoColor=white)](https://github.com/proudcat8/AayuAvurveda/releases/download/v1.1.0/aayu-avurveda-v1.1.0.apk)
+[![Download APK](https://img.shields.io/badge/Download_APK-v1.2.0-2e7d32?style=for-the-badge&logo=android&logoColor=white)](https://github.com/proudcat8/AayuAvurveda/releases/download/v1.2.0/aayu-avurveda-v1.2.0.apk)
 
 </div>
 
 ---
 
+## What it is
+
+The app displays the same storefront as the website:
+
+**<https://proudcat8.github.io/AayuAvurveda/>**
+
+There is no second catalogue to maintain. Products, prices, stock, shipping and payment settings live in the website’s JSON catalogue; the app loads the site fresh, so a change published from the shop’s private studio appears on phones without an app update.
+
 ## Screenshots
 
-| Home | Herbs | Details |
+| Home | Shop | Product |
 | :---: | :---: | :---: |
-| <img src="docs/screenshots/home.jpg" width="230" alt="Home screen" /> | <img src="docs/screenshots/herbs.jpg" width="230" alt="Herb library" /> | <img src="docs/screenshots/herb-detail.jpg" width="230" alt="Herb detail" /> |
+| <img src="docs/screenshots/home.jpg" width="210" alt="Home" /> | <img src="docs/screenshots/shop.jpg" width="210" alt="Shop" /> | <img src="docs/screenshots/product.jpg" width="210" alt="Product" /> |
 
-| Daily rhythm | Dosha quiz |
-| :---: | :---: |
-| <img src="docs/screenshots/lifestyle.jpg" width="230" alt="Daily rhythm" /> | <img src="docs/screenshots/dosha-quiz.jpg" width="230" alt="Dosha quiz result" /> |
+| Checkout | UPI payment | Learn |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/checkout.jpg" width="210" alt="Checkout" /> | <img src="docs/screenshots/payment.jpg" width="210" alt="UPI payment" /> | <img src="docs/screenshots/learn.jpg" width="210" alt="Herb library" /> |
 
-## Features
+## Native behaviour
 
-- **Herb library** — 16 carefully written herbs with benefits, how-to-use guidance, safety notes and dosha effects.
-- **Search & filters** — find herbs by name, scientific name or benefit; filter by category.
-- **Favourites** — save herbs with a tap; choices persist in SharedPreferences.
-- **Herb details** — a dedicated screen with a full write-up and a share action.
-- **Daily rhythm** — six dinacharya blocks, from a 6 AM morning ritual to a 9 PM wind-down.
-- **Dosha quiz** — eight questions that calculate your dominant Vata, Pitta or Kapha constitution, with practical balancing tips.
-- **Daily tip** — a rotating wellness idea on the home screen.
-- **Custom splash screen** and a branded launcher icon.
-- **Dark-mode ready** — colours follow the system theme.
+- **WebView shell** with JavaScript, DOM storage and cookies enabled, so the basket survives across pages and visits.
+- **External intents** for UPI (`upi:`), WhatsApp, telephone, email and any non-Aayu link. The storefront stays inside the app.
+- **File uploads** wired to the Android file picker — the private studio’s photo upload works in the app too.
+- **Back handling** walks the web history before leaving the app.
+- **Swipe to refresh**, a thin progress bar and a calm offline state with retry.
+- **System theme** chrome in the same cream and forest palette as the shop.
 
 ## Install
 
 Download the signed release APK:
 
-**[aayu-avurveda-v1.1.0.apk](https://github.com/proudcat8/AayuAvurveda/releases/download/v1.1.0/aayu-avurveda-v1.1.0.apk)** (5.2 MB · Android 7.0+)
+**[aayu-avurveda-v1.2.0.apk](https://github.com/proudcat8/AayuAvurveda/releases/download/v1.2.0/aayu-avurveda-v1.2.0.apk)** (5.1 MB · Android 7.0+)
 
 Or browse [all releases](https://github.com/proudcat8/AayuAvurveda/releases).
 
 ## Tech
 
-- **Kotlin** with Android Views (XML) and Material Components
-- Min SDK 24 · Target/compile SDK 34 · JVM target 17
-- ViewBinding, RecyclerView, Fragments, SharedPreferences
-- No third-party network services — the app works fully offline
-
-## Project structure
-
-```
-app/src/main/
-├── assets/logo.jpeg                  # brand asset, kept with the app
-├── java/com/aayu/avurveda/
-│   ├── data/                         # Herb, HerbRepository, DoshaQuiz,
-│   │                                 # LifestyleRepository, TipRepository, Favorites
-│   └── ui/                           # SplashActivity, MainActivity, HomeFragment,
-│                                     # HerbsFragment, HerbDetailActivity,
-│                                     # LifestyleFragment, DoshaQuizFragment
-└── res/                              # layouts, drawables, themes, menu, mipmaps
-```
+- **Kotlin** with Android Views (XML), Material Components and a single WebView.
+- Min SDK 24 · Target/compile SDK 34 · JVM target 17.
+- No bundled catalogue and no third-party network services beyond the live site and its fonts.
 
 ## Build
 
-Open this folder (`AayuAvurveda/`) in Android Studio, or use the Gradle wrapper from a terminal with JDK 17+ and Android SDK 34 installed:
-
 ```bash
+cd AayuAvurveda
 ./gradlew assembleDebug
 ```
 
-The debug APK is written to `app/build/outputs/apk/debug/`.
-
-### Signed release build
-
-The release build reads signing details from environment variables so that no secrets live in the repository:
+For a signed release build:
 
 ```bash
 export AAYU_KEYSTORE=/absolute/path/to/aayu-release.jks
@@ -87,14 +72,8 @@ export AAYU_KEY_PASSWORD=…
 ./gradlew assembleRelease
 ```
 
-If `AAYU_KEYSTORE` is not set, the release variant is still buildable but unsigned.
+The signed APK is written to `app/build/outputs/apk/release/`.
 
-## Website
+## Content note
 
-The web companion lives in the repository’s [`web/`](../web) folder and is published at:
-
-**<https://proudcat8.github.io/AayuAvurveda/>**
-
-## Disclaimer
-
-This app is for **educational wellness information only**. It is not medical advice, diagnosis or treatment, and it does not replace care from a qualified healthcare professional. Always consult a practitioner before using herbs — especially during pregnancy, while breastfeeding, or if you take prescription medication.
+The herb library, daily rhythm and dosha quiz are educational wellness content, not medical advice. Herbs can interact with medicines; consult a qualified practitioner before using them medicinally.

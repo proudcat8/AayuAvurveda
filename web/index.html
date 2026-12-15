@@ -3,29 +3,29 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Aayu Avurveda — Ayurvedic Herbs &amp; Daily Wellness</title>
-  <meta name="description" content="Aayu Avurveda is a gentle guide to Ayurvedic herbs, daily rituals and dosha wisdom — available as a free Android app and on the web." />
+  <title>Aayu Avurveda — Small-batch Ayurvedic Rituals</title>
+  <meta name="description" content="Small-batch Ayurvedic herbs, oils and rituals for everyday balance. Thoughtfully made in India, shipped across the country. Shop the Aayu apothecary." />
   <link rel="canonical" href="https://proudcat8.github.io/AayuAvurveda/" />
   <meta name="theme-color" content="#143C2B" />
   <link rel="icon" type="image/png" href="assets/logo.png" />
 
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Aayu Avurveda" />
-  <meta property="og:title" content="Aayu Avurveda — Ancient wisdom. Everyday balance." />
-  <meta property="og:description" content="Explore Ayurvedic herbs, daily rituals and your dosha. Free Android app and web companion." />
+  <meta property="og:title" content="Aayu Avurveda — Small-batch Ayurvedic Rituals" />
+  <meta property="og:description" content="Herbs, oils and slow-made essentials for everyday balance. Rooted in tradition, made for now." />
   <meta property="og:url" content="https://proudcat8.github.io/AayuAvurveda/" />
   <meta property="og:image" content="https://proudcat8.github.io/AayuAvurveda/assets/og-image.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Aayu Avurveda — Ancient wisdom. Everyday balance." />
-  <meta name="twitter:description" content="Ayurvedic herbs, gentle daily rituals and dosha wisdom in a free Android app." />
+  <meta name="twitter:title" content="Aayu Avurveda — Small-batch Ayurvedic Rituals" />
+  <meta name="twitter:description" content="Herbs, oils and slow-made essentials for everyday balance." />
   <meta name="twitter:image" content="https://proudcat8.github.io/AayuAvurveda/assets/og-image.jpg" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="store.css" />
   <script>
-    // Apply the saved theme before first paint to avoid a flash.
     (function () {
       try {
         var stored = localStorage.getItem("aayuTheme");
@@ -34,40 +34,46 @@
       } catch (e) {}
     })();
   </script>
-
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "MobileApplication",
+    "@type": "Store",
     "name": "Aayu Avurveda",
-    "description": "An educational Ayurvedic wellness guide with a herb library, daily rhythm and dosha quiz.",
-    "operatingSystem": "Android 7.0+",
-    "applicationCategory": "HealthApplication",
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" },
-    "downloadUrl": "https://github.com/proudcat8/AayuAvurveda/releases/download/v1.1.0/aayu-avurveda-v1.1.0.apk",
+    "description": "Small-batch Ayurvedic herbs, oils and daily rituals, made in India.",
+    "url": "https://proudcat8.github.io/AayuAvurveda/",
     "image": "https://proudcat8.github.io/AayuAvurveda/assets/logo.png",
-    "author": { "@type": "Organization", "name": "Aayu Avurveda" }
+    "priceRange": "₹249–₹599",
+    "currenciesAccepted": "INR",
+    "paymentAccepted": "UPI",
+    "areaServed": "India"
   }
   </script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
 
+  <div class="announcement">
+    <div class="container announcement-inner">
+      <p id="announcementText">Free shipping on orders over ₹999 · Small-batch, made in India</p>
+      <span class="announcement-side">Rooted in ritual · shipped across India</span>
+    </div>
+  </div>
+
   <header class="site-header" id="siteHeader">
     <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="Aayu Avurveda home">
+      <a class="brand" href="index.html" aria-label="Aayu Avurveda home">
         <span class="brand-mark"><img src="assets/logo.png" alt="" width="44" height="44" /></span>
         <span class="brand-text">
           <span class="brand-name">Aayu Avurveda</span>
-          <span class="brand-sub">herbs · rituals · balance</span>
+          <span class="brand-sub">the everyday apothecary</span>
         </span>
       </a>
 
       <nav class="nav" id="primaryNav" aria-label="Main navigation">
-        <a href="#herbs">Herb library</a>
-        <a href="#rhythm">Daily rhythm</a>
-        <a href="#dosha">Dosha quiz</a>
-        <a href="#download">Download</a>
+        <a href="shop.html">Shop</a>
+        <a href="index.html#story">Our story</a>
+        <a href="learn.html">Learn</a>
+        <a href="index.html#app">App</a>
       </nav>
 
       <div class="header-actions">
@@ -75,7 +81,11 @@
           <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17a5 5 0 1 0 0-10 5 5 0 0 0 0 10Zm0-14a1 1 0 0 1 1 1v1a1 1 0 1 1-2 0V4a1 1 0 0 1 1-1Zm0 16a1 1 0 0 1 1 1v1a1 1 0 1 1-2 0v-1a1 1 0 0 1 1-1ZM4 11h1a1 1 0 1 1 0 2H4a1 1 0 1 1 0-2Zm15 0h1a1 1 0 1 1 0 2h-1a1 1 0 1 1 0-2ZM6.34 5.34a1 1 0 0 1 1.42 0l.7.71a1 1 0 0 1-1.41 1.41l-.71-.7a1 1 0 0 1 0-1.42Zm10.2 10.2a1 1 0 0 1 1.41 0l.71.71a1 1 0 0 1-1.42 1.41l-.7-.7a1 1 0 0 1 0-1.42Zm1.41-10.91a1 1 0 0 1 0 1.42l-.7.7a1 1 0 1 1-1.42-1.41l.71-.71a1 1 0 0 1 1.41 0Zm-10.2 10.2a1 1 0 0 1 0 1.42l-.7.7a1 1 0 1 1-1.42-1.41l.71-.71a1 1 0 0 1 1.41 0Z"/></svg>
           <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"/></svg>
         </button>
-        <a class="btn btn-primary btn-sm header-cta" href="#download">Get the app</a>
+        <a class="cart-link" href="checkout.html" data-open-cart aria-label="Open basket">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+          <span class="cart-label">Basket</span>
+          <span class="cart-count" data-cart-count>0</span>
+        </a>
         <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primaryNav">
           <svg class="icon-menu" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
           <svg class="icon-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
@@ -85,237 +95,206 @@
   </header>
 
   <main id="main">
-    <!-- HERO -->
-    <section class="hero">
-      <div class="hero-glow" aria-hidden="true"></div>
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="leaf-dot">🌿</span> Inspired by 5,000 years of Ayurveda</p>
-          <h1>Ancient wisdom.<br /><em>Everyday balance.</em></h1>
-          <p class="hero-lede">A quiet companion for modern life — explore time-honoured herbs, gentle daily rituals and the wisdom of your dosha.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#herbs">Explore the herb library</a>
-            <a class="btn btn-ghost" href="#download">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a1 1 0 0 1 1 1v9.59l2.3-2.3a1 1 0 1 1 1.4 1.42l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 1 1 1.4-1.42l2.3 2.3V4a1 1 0 0 1 1-1ZM5 19a1 1 0 0 1 1-1h12a1 1 0 1 1 0 2H6a1 1 0 0 1-1-1Z"/></svg>
-              Download for Android
-            </a>
+    <section class="shop-hero">
+      <div class="container shop-hero-grid">
+        <div class="shop-hero-copy">
+          <p class="store-kicker">Small-batch Ayurveda · made in India</p>
+          <h1>Rituals,<br /><em>rooted.</em></h1>
+          <p class="shop-hero-lede">Thoughtful herbs and slow-made essentials for the everyday. No noise — just plants, practice and a little pause.</p>
+          <div class="shop-hero-actions">
+            <a class="btn btn-primary" href="shop.html">Shop the apothecary <span aria-hidden="true">→</span></a>
+            <a class="btn btn-ghost" href="#ritual">Find your ritual</a>
           </div>
-          <dl class="hero-stats">
-            <div><dt>16</dt><dd>healing herbs</dd></div>
-            <div><dt>8</dt><dd>dosha questions</dd></div>
-            <div><dt>6</dt><dd>daily rituals</dd></div>
+          <ul class="hero-trust">
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg>
+              <span data-free-shipping>Free shipping over ₹999</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c4 2.8 6 6 6 9a6 6 0 0 1-12 0c0-3 2-6.2 6-9Z"/><path d="M12 9v8"/></svg>
+              Clean, considered formulas
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M12 4v16"/><circle cx="12" cy="12" r="9"/></svg>
+              Ships across India
+            </li>
+          </ul>
+        </div>
+
+        <div class="shop-hero-art">
+          <div class="hero-frame">
+            <img src="assets/products/hero-apothecary.svg" alt="The Aayu Avurveda collection — illustrated amber bottles, pouches and tins on a warm cream ground" width="1200" height="1040" />
+          </div>
+          <svg class="hero-stamp" viewBox="0 0 120 120" aria-hidden="true">
+            <defs><path id="stampCircle" d="M60,60 m-43,0 a43,43 0 1,1 86,0 a43,43 0 1,1 -86,0" /></defs>
+            <text fill="currentColor" font-family="DM Sans, sans-serif" font-size="7.2" font-weight="700" letter-spacing="2.35">
+              <textPath href="#stampCircle" startOffset="2%">SMALL BATCH · MADE IN INDIA · AAYU AVURVEDA ·</textPath>
+            </text>
+            <path d="M60 48c7 4 10 9 10 14a10 10 0 0 1-20 0c0-5 3-10 10-14Z" fill="none" stroke="currentColor" stroke-width="1.2"/>
+            <path d="M60 56v15" stroke="currentColor" stroke-width="1.2"/>
+          </svg>
+          <a class="hero-note-card" href="product.html?p=tulsi-drops" data-hero-note>
+            <img src="assets/products/tulsi-drops.svg" alt="" width="50" height="50" data-hero-image />
+            <div>
+              <small data-hero-kicker>The morning shelf</small>
+              <strong data-hero-name>Tulsi Drops</strong>
+              <span class="price" data-hero-price>₹349 · 30 ml</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="store-section has-rule" id="shop">
+      <div class="container">
+        <div class="store-heading">
+          <div>
+            <p class="store-kicker">The apothecary</p>
+            <h2>Four quiet <em>essentials.</em></h2>
+            <p class="lede">A small, considered shelf. Each formula is made in limited batches, with plants we can name and nothing we can’t explain.</p>
+          </div>
+          <div class="store-heading-side">
+            <p>New to Ayurveda? Begin with tulsi in the morning and ashwagandha at night.</p>
+            <a class="store-link" href="shop.html">Shop all <span data-product-count>10</span> <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="product-grid" id="featuredGrid" aria-live="polite"></div>
+        <noscript><p class="lede">Please enable JavaScript to browse the apothecary.</p></noscript>
+      </div>
+    </section>
+
+    <section class="ritual-band" id="ritual">
+      <div class="container store-section">
+        <div class="ritual-grid">
+          <div class="ritual-intro">
+            <p class="store-kicker">A day, held gently</p>
+            <h2>A ritual,<br /><em>not a routine.</em></h2>
+            <p>Ayurveda begins with attention. Three small touchpoints — a drop in your water, a cup after lunch, oil warmed between your palms — are enough to change the texture of a day.</p>
+            <a class="store-link" href="learn.html#rhythm">Explore the daily rhythm <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="ritual-steps" id="ritualSteps"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="store-section" id="story">
+      <div class="container story-grid">
+        <div class="story-collage" aria-hidden="true">
+          <div class="story-shot a"><img src="assets/products/hero-apothecary.svg" alt="" loading="lazy" /></div>
+          <div class="story-shot b"><img src="assets/products/turmeric-latte.svg" alt="" loading="lazy" /></div>
+          <div class="story-shot c"><img src="assets/products/brahmi-hair-oil.svg" alt="" loading="lazy" /></div>
+          <span class="story-caption">Rooted in tradition · made for now</span>
+        </div>
+        <div class="story-copy">
+          <p class="store-kicker">Our story</p>
+          <h2>Ancient wisdom, <em>kept close.</em></h2>
+          <p class="story-text">Aayu began as a small herb library — a way to remember the plants our grandmothers reached for. It grew into a shelf of everyday essentials: honest formulas, made slowly, in batches small enough to check by hand.</p>
+          <p class="story-text">We don’t promise miracles. We offer the old, quiet things: good plants, a little rhythm, and the permission to slow down.</p>
+          <dl class="story-stats">
+            <div><dt>10</dt><dd>considered formulas</dd></div>
+            <div><dt>100%</dt><dd>named ingredients</dd></div>
+            <div><dt>India</dt><dd>small-batch made</dd></div>
           </dl>
-          <p class="hero-note">Free · No ads · A calmer way to begin</p>
+          <a class="store-link" href="learn.html" style="margin-top: 26px;">Read the herb library <span aria-hidden="true">→</span></a>
         </div>
+      </div>
+    </section>
 
-        <div class="hero-art" aria-hidden="true">
-          <div class="orbital-ring ring-one"></div>
-          <div class="orbital-ring ring-two"></div>
-          <div class="hero-logo">
-            <img src="assets/logo.png" alt="" width="512" height="512" />
+    <section class="store-section balance-section" id="balance">
+      <div class="container">
+        <div class="store-heading">
+          <div>
+            <p class="store-kicker">Know your nature</p>
+            <h2>Find your <em>balance.</em></h2>
           </div>
-          <span class="orbit-label label-vata">🌬️ Vata</span>
-          <span class="orbit-label label-pitta">🔥 Pitta</span>
-          <span class="orbit-label label-kapha">🌊 Kapha</span>
-          <span class="floating-leaf leaf-a">🌿</span>
-          <span class="floating-leaf leaf-b">🍃</span>
-          <span class="floating-leaf leaf-c">🌸</span>
-          <div class="hero-caption">
-            <strong>Aayu Avurveda</strong>
-            <span>rooted in nature</span>
+          <div class="store-heading-side">
+            <p>Vata, Pitta and Kapha live in all of us in different proportions. Curiosity is the place to begin.</p>
+            <a class="store-link" href="learn.html#dosha">Take the dosha quiz <span aria-hidden="true">→</span></a>
           </div>
         </div>
+        <div class="balance-grid">
+          <a class="balance-card vata" href="learn.html#dosha">
+            <span class="balance-glyph" aria-hidden="true">🌬️</span>
+            <span class="balance-arrow" aria-hidden="true">↗</span>
+            <h3>Vata</h3>
+            <p class="balance-essence">Air &amp; space · light, mobile</p>
+            <p class="balance-copy">For the restless mind: warmth, oil, routine and food that grounds.</p>
+          </a>
+          <a class="balance-card pitta" href="learn.html#dosha">
+            <span class="balance-glyph" aria-hidden="true">🔥</span>
+            <span class="balance-arrow" aria-hidden="true">↗</span>
+            <h3>Pitta</h3>
+            <p class="balance-essence">Fire &amp; water · sharp, focused</p>
+            <p class="balance-copy">For the bright, driven day: cooling foods, space to exhale, less intensity.</p>
+          </a>
+          <a class="balance-card kapha" href="learn.html#dosha">
+            <span class="balance-glyph" aria-hidden="true">🌊</span>
+            <span class="balance-arrow" aria-hidden="true">↗</span>
+            <h3>Kapha</h3>
+            <p class="balance-essence">Earth &amp; water · steady, calm</p>
+            <p class="balance-copy">For the heavy, slow season: movement, spice, stimulation and morning light.</p>
+          </a>
+        </div>
       </div>
     </section>
 
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee-track">
-        <span>Ahimsa · non-harm</span><span>Dinacharya · daily rhythm</span><span>Agni · digestive fire</span><span>Ojas · vitality</span><span>Prana · life force</span>
-        <span>Ahimsa · non-harm</span><span>Dinacharya · daily rhythm</span><span>Agni · digestive fire</span><span>Ojas · vitality</span><span>Prana · life force</span>
-      </div>
-    </div>
-
-    <!-- FEATURES -->
-    <section class="section features" id="about">
+    <section class="store-section has-rule" id="learn">
       <div class="container">
-        <div class="section-head reveal">
-          <p class="eyebrow">A gentle beginning</p>
-          <h2>Wellness, without the noise.</h2>
-          <p class="lede">No dashboards, no guilt, no endless metrics. Just a few thoughtful tools to help you listen to your body a little more closely.</p>
-        </div>
-        <div class="feature-grid">
-          <article class="feature-card reveal">
-            <div class="feature-icon icon-green">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.05 8.05c-2.73 2.73-2.73 7.15-.02 9.88 2.73 2.73 7.15 2.73 9.88 0C21.15 12.7 21.72 6.56 21.72 2.28c-4.29 0-10.42.57-15.67 5.77ZM15.53 15.53c-1.95 1.95-5.12 1.95-7.07 0-1.95-1.95-1.95-5.12 0-7.07 2.64-2.64 6.34-3.56 9.4-3.75-.2 3.06-.76 7.25-2.33 10.82Z"/></svg>
-            </div>
-            <h3>A living herb library</h3>
-            <p>Sixteen kitchen-garden classics — from tulsi to shatavari — with benefits, traditional use, dosha effects and honest safety notes.</p>
-            <a href="#herbs" class="text-link">Browse the herbs <span>→</span></a>
-          </article>
-          <article class="feature-card reveal">
-            <div class="feature-icon icon-gold">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a1 1 0 0 1 1 1v1.06A8 8 0 0 1 20 12h1a1 1 0 1 1 0 2h-1a8 8 0 0 1-7 7.94V23a1 1 0 1 1-2 0v-1.06A8 8 0 0 1 4 14H3a1 1 0 1 1 0-2h1a8 8 0 0 1 7-7.94V3a1 1 0 0 1 1-1Zm0 4a6 6 0 1 0 0 12 6 6 0 0 0 0-12Zm0 3a3 3 0 1 1 0 6 3 3 0 0 1 0-6Z"/></svg>
-            </div>
-            <h3>A rhythm that fits</h3>
-            <p>A simple dinacharya — morning ritual, main meal, evening wind-down — designed to be adapted, not obeyed. Small habits, held gently.</p>
-            <a href="#rhythm" class="text-link">See the daily rhythm <span>→</span></a>
-          </article>
-          <article class="feature-card reveal">
-            <div class="feature-icon icon-clay">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16Zm0-13a4 4 0 0 0-4 4h2a2 2 0 1 1 2 2c-.55 0-1 .45-1 1v2h2v-1.1A4 4 0 1 0 12 7Zm-1 11h2v-2h-2v2Z"/></svg>
-            </div>
-            <h3>Meet your dosha</h3>
-            <p>Eight thoughtful questions offer a first glimpse of your Vata, Pitta or Kapha nature — with practical ways to find balance.</p>
-            <a href="#dosha" class="text-link">Take the quiz <span>→</span></a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- HERBS -->
-    <section class="section herbs-section" id="herbs">
-      <div class="container">
-        <div class="section-head reveal">
-          <p class="eyebrow">The herb library</p>
-          <h2>Nature’s quiet helpers.</h2>
-          <p class="lede">Familiar plants with deep roots. Search by name or benefit, or wander by category. Tap any herb for traditional uses and safety notes.</p>
-        </div>
-
-        <div class="herb-toolbar reveal">
-          <label class="search-field">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5Zm-6 0A4.5 4.5 0 1 1 14 9.5 4.5 4.5 0 0 1 9.5 14Z"/></svg>
-            <input type="search" id="herbSearch" placeholder="Search herbs, benefits…" autocomplete="off" aria-label="Search herbs" />
-            <button class="search-clear" id="searchClear" type="button" aria-label="Clear search" hidden>×</button>
-          </label>
-          <div class="filter-pills" id="filterPills" role="group" aria-label="Filter herbs by category"></div>
-        </div>
-
-        <div class="herb-meta">
-          <p id="herbCount" aria-live="polite">16 herbs</p>
-          <button class="fav-filter" id="favFilter" type="button" aria-pressed="false">♡ Saved herbs</button>
-        </div>
-
-        <div class="herb-grid" id="herbGrid"></div>
-        <noscript>
-          <p style="padding: 24px; text-align: center; color: var(--muted);">Please enable JavaScript to explore the herb library, daily rhythm and dosha quiz.</p>
-        </noscript>
-        <div class="empty-state" id="herbEmpty" hidden>
-          <span>🌾</span>
-          <h3>No herbs found</h3>
-          <p>Try a different word or explore another category.</p>
-          <button class="btn btn-ghost btn-sm" id="resetHerbs" type="button">Reset filters</button>
-        </div>
-      </div>
-    </section>
-
-    <!-- RHYTHM -->
-    <section class="section rhythm-section" id="rhythm">
-      <div class="container">
-        <div class="section-head reveal">
-          <p class="eyebrow">Dinacharya</p>
-          <h2>A day in balance.</h2>
-          <p class="lede">Ayurveda loves a gentle routine. These six touchpoints are invitations — pick one, practise it for a week, and notice how it feels.</p>
-        </div>
-        <div class="rhythm-timeline" id="rhythmTimeline"></div>
-        <div class="rhythm-footnote reveal">
-          <span class="footnote-mark">🌿</span>
-          <p><strong>The six tastes.</strong> A balanced meal includes sweet, sour, salty, pungent, bitter and astringent. Each taste supports a different part of digestion — and a different part of feeling satisfied.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- DOSHA -->
-    <section class="section dosha-section" id="dosha">
-      <div class="container dosha-grid">
-        <div class="dosha-intro reveal">
-          <p class="eyebrow">Know your nature</p>
-          <h2>Your dosha is a conversation, not a label.</h2>
-          <p class="lede">Ayurveda describes three energies — Vata (air &amp; space), Pitta (fire &amp; water) and Kapha (earth &amp; water). We all carry a mix. This short quiz is a starting point for curiosity, not a diagnosis.</p>
-          <div class="dosha-cards">
-            <div class="dosha-mini mini-vata"><span>🌬️</span><div><strong>Vata</strong><small>light · creative · mobile</small></div></div>
-            <div class="dosha-mini mini-pitta"><span>🔥</span><div><strong>Pitta</strong><small>sharp · focused · warm</small></div></div>
-            <div class="dosha-mini mini-kapha"><span>🌊</span><div><strong>Kapha</strong><small>steady · calm · nurturing</small></div></div>
+        <div class="store-heading">
+          <div>
+            <p class="store-kicker">The library</p>
+            <h2>Learn the <em>language.</em></h2>
+          </div>
+          <div class="store-heading-side">
+            <p>Free, unhurried education — the plants, the rhythm and the questions worth asking.</p>
           </div>
         </div>
-
-        <div class="quiz-card reveal" id="quizCard" aria-live="polite">
-          <!-- Rendered by app.js -->
+        <div class="learn-strip-grid">
+          <a class="learn-strip-card" href="learn.html#herbs">
+            <span class="arrow" aria-hidden="true">↗</span>
+            <small>01 · The plants</small>
+            <h3>The herb library</h3>
+            <p>Sixteen kitchen-garden classics, with traditional uses and honest safety notes.</p>
+          </a>
+          <a class="learn-strip-card" href="learn.html#rhythm">
+            <span class="arrow" aria-hidden="true">↗</span>
+            <small>02 · The day</small>
+            <h3>Daily rhythm</h3>
+            <p>Six gentle touchpoints — morning, main meal, evening — designed to be adapted, not obeyed.</p>
+          </a>
+          <a class="learn-strip-card" href="learn.html#dosha">
+            <span class="arrow" aria-hidden="true">↗</span>
+            <small>03 · The self</small>
+            <h3>Dosha quiz</h3>
+            <p>Eight thoughtful questions for a first glimpse of your Vata, Pitta or Kapha nature.</p>
+          </a>
         </div>
       </div>
     </section>
 
-    <!-- DOWNLOAD -->
-    <section class="section download-section" id="download">
-      <div class="container download-grid">
-        <div class="download-copy reveal">
-          <p class="eyebrow">The Aayu app</p>
-          <h2>Carry a little calm in your pocket.</h2>
-          <p class="lede">The full experience, built for Android — herb library, daily rhythm, dosha quiz and a rotating tip of the day. Free, private and yours to keep.</p>
-          <div class="download-actions">
-            <a class="btn btn-primary btn-download" href="https://github.com/proudcat8/AayuAvurveda/releases/download/v1.1.0/aayu-avurveda-v1.1.0.apk" download>
+    <section class="app-band" id="app">
+      <div class="container app-band-grid">
+        <div>
+          <p class="store-kicker" style="color:#c5d5c1;">The Aayu app</p>
+          <h2>A little apothecary, <em>in your pocket.</em></h2>
+          <p>The full Aayu experience, built for Android — shop the shelf, revisit your herb library, take the dosha quiz and keep the daily rhythm close. Free, private and always up to date with the website.</p>
+          <div class="app-band-actions">
+            <a class="btn btn-primary" href="https://github.com/proudcat8/AayuAvurveda/releases/download/v1.2.0/aayu-avurveda-v1.2.0.apk" download>
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a1 1 0 0 1 1 1v9.59l2.3-2.3a1 1 0 1 1 1.4 1.42l-4 4a1 1 0 0 1-1.4 0l-4-4a1 1 0 1 1 1.4-1.42l2.3 2.3V4a1 1 0 0 1 1-1ZM5 19a1 1 0 0 1 1-1h12a1 1 0 1 1 0 2H6a1 1 0 0 1-1-1Z"/></svg>
               Download the APK
             </a>
-            <a class="btn btn-ghost" href="https://github.com/proudcat8/AayuAvurveda" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
-              View on GitHub
-            </a>
+            <a class="btn btn-ghost" href="learn.html#download">All download details</a>
           </div>
-          <ul class="download-meta">
-            <li><span>Version</span><strong>1.1.0</strong></li>
-            <li><span>Size</span><strong>≈ 5 MB</strong></li>
+          <ul class="app-meta">
+            <li><span>Version</span><strong>1.2.0</strong></li>
+            <li><span>Size</span><strong>5.1 MB</strong></li>
             <li><span>Requires</span><strong>Android 7.0+</strong></li>
             <li><span>Price</span><strong>Free</strong></li>
           </ul>
-          <div class="qr-block">
-            <img src="assets/download-qr.png" alt="QR code linking to the Aayu Avurveda APK download" width="132" height="132" loading="lazy" />
-            <p><strong>On your phone?</strong> Scan to download directly. You may need to allow installs from your browser the first time.</p>
-          </div>
         </div>
-
-        <div class="phone-wrap reveal" aria-hidden="true">
-          <span class="floating-chip chip-one">16 herbs</span>
-          <span class="floating-chip chip-two">offline-ready</span>
-          <span class="floating-chip chip-three">free forever</span>
-          <div class="phone">
-            <div class="phone-notch"></div>
-            <div class="app-screen">
-              <div class="app-status"><span>9:41</span><span>● ● ●</span></div>
-              <div class="app-header">
-                <img src="assets/logo.png" alt="" width="36" height="36" />
-                <div><strong>Aayu Avurveda</strong><small>Namaste 🙏</small></div>
-                <span class="app-header-leaf">🌿</span>
-              </div>
-              <div class="app-hero">
-                <small>AYURVEDA · DAILY WELLNESS</small>
-                <h4>A little balance, every day</h4>
-                <p>Ancient herbs and gentle rituals for a calmer you.</p>
-                <span class="app-cta">Discover your dosha</span>
-              </div>
-              <div class="app-tip">
-                <span class="app-tip-emoji">💧</span>
-                <div><strong>Tip of the day</strong><p>Begin your morning with a glass of warm water.</p></div>
-              </div>
-              <div class="app-label">Explore healing herbs</div>
-              <div class="app-herbs">
-                <div class="app-herb"><span>🌿</span><strong>Tulsi</strong><small>Immunity</small></div>
-                <div class="app-herb"><span>🫚</span><strong>Ginger</strong><small>Digestion</small></div>
-                <div class="app-herb"><span>🧠</span><strong>Brahmi</strong><small>Calm</small></div>
-              </div>
-              <div class="app-nav"><span class="active">Home</span><span>Herbs</span><span>Rituals</span><span>Dosha</span></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- SAFETY -->
-    <section class="section safety-section">
-      <div class="container safety-inner reveal">
-        <div class="safety-mark">🌿</div>
-        <div>
-          <h2>A gentle note on safety.</h2>
-          <p>Aayu Avurveda is an educational wellness guide, not medical advice. Herbs can interact with medicines and may not suit everyone. Please consult a qualified Ayurvedic practitioner or doctor before making changes — especially during pregnancy or if you live with a health condition. Listen to your body first.</p>
+        <div class="app-qr-card">
+          <img src="assets/download-qr.png" alt="QR code linking to the Aayu Avurveda Android app" width="220" height="220" loading="lazy" />
+          <p>Scan with your phone camera to download the app.</p>
         </div>
       </div>
     </section>
@@ -324,69 +303,47 @@
   <footer class="site-footer">
     <div class="container footer-grid">
       <div class="footer-brand">
-        <a class="brand" href="#top">
+        <a class="brand" href="index.html">
           <span class="brand-mark"><img src="assets/logo.png" alt="" width="44" height="44" /></span>
-          <span class="brand-text"><span class="brand-name">Aayu Avurveda</span><span class="brand-sub">herbs · rituals · balance</span></span>
+          <span class="brand-text"><span class="brand-name">Aayu Avurveda</span><span class="brand-sub">the everyday apothecary</span></span>
         </a>
-        <p>An independent, open-source wellness project made with care — and a little ghee.</p>
+        <p>A small, independent Ayurvedic apothecary and herb library. Made slowly, in India, with a little ghee.</p>
+        <div class="footer-shopline">
+          <span>Small batch</span>
+          <span>Plant first</span>
+          <span>Made in India</span>
+        </div>
       </div>
       <div class="footer-col">
-        <h3>Explore</h3>
-        <a href="#herbs">Herb library</a>
-        <a href="#rhythm">Daily rhythm</a>
-        <a href="#dosha">Dosha quiz</a>
+        <h3>Shop</h3>
+        <a href="shop.html">The apothecary</a>
+        <a href="shop.html?category=Immunity">Immunity</a>
+        <a href="shop.html?category=Calm%20%26%20Sleep">Calm &amp; sleep</a>
+        <a href="checkout.html">Your basket</a>
       </div>
       <div class="footer-col">
-        <h3>Project</h3>
-        <a href="https://github.com/proudcat8/AayuAvurveda" target="_blank" rel="noopener">GitHub repository</a>
-        <a href="https://github.com/proudcat8/AayuAvurveda/releases" target="_blank" rel="noopener">Releases</a>
-        <a href="https://github.com/proudcat8/AayuAvurveda/releases/download/v1.1.0/aayu-avurveda-v1.1.0.apk" download>Download APK</a>
+        <h3>Learn</h3>
+        <a href="learn.html#herbs">Herb library</a>
+        <a href="learn.html#rhythm">Daily rhythm</a>
+        <a href="learn.html#dosha">Dosha quiz</a>
+        <a href="learn.html#download">The app</a>
       </div>
       <div class="footer-col">
-        <h3>Remember</h3>
-        <p class="footer-note">This site shares traditional knowledge for education and enjoyment. It is not a substitute for professional medical care.</p>
+        <h3>Help</h3>
+        <a href="policies.html#shipping">Shipping &amp; returns</a>
+        <a href="policies.html#payment">UPI payments</a>
+        <a href="policies.html#privacy">Privacy</a>
+        <a href="policies.html#contact">Contact us</a>
+        <p class="footer-note" style="margin-top: 14px;">Aayu Avurveda is an educational wellness store, not medical advice. Consult a qualified practitioner before using herbs medicinally.</p>
       </div>
     </div>
     <div class="container footer-bottom">
       <p>© <span id="year">2026</span> Aayu Avurveda. Rooted in tradition, made for today.</p>
-      <p>🌿 Ahimsa · Satya · Santosha</p>
+      <p><a href="policies.html">Policies</a> · Ahimsa · Satya · Santosha</p>
     </div>
   </footer>
 
-  <!-- HERB DIALOG -->
-  <dialog class="herb-dialog" id="herbDialog" aria-labelledby="dialogName">
-    <div class="dialog-inner">
-      <button class="dialog-close" id="dialogClose" type="button" aria-label="Close herb details">×</button>
-      <div class="dialog-hero">
-        <span class="dialog-emoji" id="dialogEmoji">🌿</span>
-        <div>
-          <span class="dialog-category" id="dialogCategory">Immunity</span>
-          <h2 id="dialogName">Tulsi</h2>
-          <p class="dialog-sci" id="dialogSci">Ocimum tenuiflorum</p>
-        </div>
-        <button class="dialog-fav" id="dialogFav" type="button" aria-label="Save herb" aria-pressed="false">♡</button>
-      </div>
-      <p class="dialog-desc" id="dialogDesc"></p>
-      <div class="dialog-block">
-        <h3>Benefits</h3>
-        <ul id="dialogBenefits"></ul>
-      </div>
-      <div class="dialog-block">
-        <h3>How to use</h3>
-        <p id="dialogUsage"></p>
-      </div>
-      <div class="dialog-block dialog-safety">
-        <h3>Good to know</h3>
-        <p id="dialogSafety"></p>
-      </div>
-      <div class="dialog-block">
-        <h3>Dosha effect</h3>
-        <p id="dialogDosha"></p>
-      </div>
-      <p class="dialog-note">Traditional information, not medical advice. Consult a qualified practitioner before using herbs medicinally.</p>
-    </div>
-  </dialog>
-
-  <script src="app.js" defer></script>
+  <script src="store.js" defer></script>
+  <script src="home.js" defer></script>
 </body>
 </html>

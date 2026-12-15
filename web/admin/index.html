@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex,nofollow,noarchive,noimageindex" />
+  <meta name="googlebot" content="noindex,nofollow" />
+  <meta name="theme-color" content="#14352A" />
+  <title>Aayu Studio — Staff</title>
+  <link rel="icon" type="image/png" href="../assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body class="admin-body">
+
+  <section class="login-shell" id="loginView">
+    <div class="login-brand">
+      <a class="login-logo" href="../index.html">
+        <img src="../assets/logo.png" alt="" width="56" height="56" />
+        <span>Aayu Avurveda</span>
+      </a>
+      <div class="login-brand-copy">
+        <p class="admin-kicker">Aayu Studio · staff only</p>
+        <h1>The quiet back <em>room.</em></h1>
+        <p>Manage the shelf, adjust the store, and publish when you’re ready. Changes go live on the website — and in the app — within a minute.</p>
+      </div>
+      <div class="login-brand-art" aria-hidden="true">
+        <img src="../assets/products/hero-apothecary.svg" alt="" />
+      </div>
+      <p class="login-brand-foot">Hidden by design · not listed in search or navigation.</p>
+    </div>
+
+    <div class="login-panel">
+      <div class="login-card">
+        <div class="login-card-head">
+          <span class="admin-seal" aria-hidden="true">🌿</span>
+          <p class="admin-kicker">Staff access</p>
+          <h2>Welcome back.</h2>
+          <p>Enter the studio password to continue.</p>
+        </div>
+        <form id="loginForm" autocomplete="current-password">
+          <label class="admin-field">
+            <span>Password</span>
+            <input type="password" id="loginPassword" autocomplete="current-password" required placeholder="Your studio password" />
+          </label>
+          <p class="admin-error" id="loginError" role="alert" hidden></p>
+          <button class="admin-btn admin-btn-primary admin-btn-block" type="submit" id="loginSubmit">Unlock studio</button>
+        </form>
+        <p class="login-help">First time? Use the setup password from your handover notes, then change it under <strong>Store settings → Security</strong>.</p>
+        <p class="login-legal">Protected by a local password gate and a GitHub access token. Do not share this URL or the token.</p>
+      </div>
+      <p class="login-back"><a href="../index.html">← Back to the shop</a></p>
+    </div>
+  </section>
+
+  <div class="admin-app" id="adminApp" hidden>
+    <div class="admin-scrim" id="adminScrim"></div>
+    <aside class="admin-sidebar" id="adminSidebar">
+      <div class="sidebar-head">
+        <a class="sidebar-brand" href="../index.html">
+          <img src="../assets/logo.png" alt="" width="40" height="40" />
+          <span><strong>Aayu Studio</strong><small>Staff workspace</small></span>
+        </a>
+        <button class="sidebar-close" id="sidebarClose" type="button" aria-label="Close menu">×</button>
+      </div>
+
+      <nav class="admin-nav" aria-label="Studio sections">
+        <button class="admin-nav-item is-active" type="button" data-view="overview">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v4h-7zM13 10h7v10h-7zM4 13h7v7H4z"/></svg>
+          Overview
+        </button>
+        <button class="admin-nav-item" type="button" data-view="products">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 8 8-4 8 4-8 4-8-4Z"/><path d="M4 8v8l8 4 8-4V8"/><path d="M12 12v8"/></svg>
+          Products <span class="nav-count" id="navProductCount">0</span>
+        </button>
+        <button class="admin-nav-item" type="button" data-view="store">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v10h16V10"/><path d="M3 10 5 4h14l2 6"/><path d="M9 20v-6h6v6"/></svg>
+          Store settings
+        </button>
+        <button class="admin-nav-item" type="button" data-view="publish">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4"/><path d="m7 9 5-5 5 5"/><path d="M4 15v5h16v-5"/></svg>
+          Publish <span class="unsaved-dot" id="unsavedDot" hidden title="Unsaved changes"></span>
+        </button>
+        <button class="admin-nav-item" type="button" data-view="guide">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3V4Z"/><path d="M5 17a3 3 0 0 1 3-3h11"/></svg>
+          Staff guide
+        </button>
+      </nav>
+
+      <div class="sidebar-foot">
+        <div class="sidebar-status">
+          <span class="status-dot" id="sidebarStatusDot"></span>
+          <div><strong id="sidebarStatusTitle">Loading…</strong><small id="sidebarStatusSub">Checking catalogue</small></div>
+        </div>
+        <button class="sidebar-link" type="button" id="sidebarLock">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+          Lock studio
+        </button>
+      </div>
+    </aside>
+
+    <div class="admin-main">
+      <header class="admin-topbar">
+        <button class="topbar-menu" id="sidebarOpen" type="button" aria-label="Open studio menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+        <div class="topbar-title">
+          <p class="admin-kicker" id="topbarKicker">Studio</p>
+          <h1 id="topbarTitle">Overview</h1>
+        </div>
+        <div class="topbar-actions">
+          <span class="draft-pill" id="draftPill">Published</span>
+          <a class="admin-btn admin-btn-ghost admin-btn-sm" href="../index.html" target="_blank" rel="noopener">View store <span aria-hidden="true">↗</span></a>
+          <button class="admin-btn admin-btn-primary admin-btn-sm" type="button" id="topbarPublish">Publish changes</button>
+        </div>
+      </header>
+
+      <div class="draft-banner" id="draftBanner" hidden>
+        <span>An unsaved draft was restored in this browser. Publish when you’re ready.</span>
+        <button type="button" id="discardDraft">Discard draft</button>
+      </div>
+
+      <main class="admin-content">
+        <section class="admin-view is-active" id="view-overview" aria-labelledby="overviewHeading">
+          <div class="view-head">
+            <div>
+              <p class="admin-kicker">The shop at a glance</p>
+              <h2 id="overviewHeading">Good morning, <em>apothecary.</em></h2>
+              <p class="view-sub" id="overviewSub">Here’s what’s on the shelf and what needs a hand.</p>
+            </div>
+            <button class="admin-btn admin-btn-primary" type="button" data-add-product>+ Add a product</button>
+          </div>
+
+          <div class="stat-grid">
+            <article class="stat-card">
+              <span>On the shelf</span>
+              <strong id="statProducts">—</strong>
+              <small><span id="statFeatured">0</span> featured on the home page</small>
+            </article>
+            <article class="stat-card">
+              <span>Low stock</span>
+              <strong id="statLow">—</strong>
+              <small>At or below your alert level</small>
+            </article>
+            <article class="stat-card">
+              <span>Sold out</span>
+              <strong id="statOut">—</strong>
+              <small>Hidden as “sold out” on the shop</small>
+            </article>
+            <article class="stat-card is-accent">
+              <span>Catalogue value</span>
+              <strong id="statValue">—</strong>
+              <small>Retail value of stock on hand</small>
+            </article>
+          </div>
+
+          <div class="overview-grid">
+            <section class="admin-card">
+              <div class="admin-card-head">
+                <div><p class="admin-kicker">Setup</p><h3>Ready for customers?</h3></div>
+                <span class="checklist-score" id="setupScore">0/5</span>
+              </div>
+              <ul class="checklist" id="setupChecklist"></ul>
+            </section>
+
+            <section class="admin-card">
+              <div class="admin-card-head">
+                <div><p class="admin-kicker">The shelf</p><h3>Needs a little attention</h3></div>
+                <button class="text-button" type="button" data-view-link="products">All products →</button>
+              </div>
+              <div class="attention-list" id="attentionList"></div>
+            </section>
+          </div>
+
+          <section class="admin-card">
+            <div class="admin-card-head">
+              <div><p class="admin-kicker">Quick actions</p><h3>What would you like to do?</h3></div>
+            </div>
+            <div class="quick-grid">
+              <button type="button" data-add-product><span>✚</span><strong>Add a product</strong><small>Photo, price, stock and story.</small></button>
+              <button type="button" data-view-link="store"><span>₹</span><strong>Update UPI &amp; shipping</strong><small>Where payments land and what delivery costs.</small></button>
+              <button type="button" data-view-link="publish"><span>↑</span><strong>Publish the site</strong><small>Send catalogue changes to GitHub Pages.</small></button>
+              <button type="button" id="quickLock"><span>⌂</span><strong>Lock the studio</strong><small>Close the back room behind you.</small></button>
+            </div>
+          </section>
+        </section>
+
+        <section class="admin-view" id="view-products" aria-labelledby="productsHeading">
+          <div class="view-head">
+            <div>
+              <p class="admin-kicker">Catalogue</p>
+              <h2 id="productsHeading">The <em>shelf.</em></h2>
+              <p class="view-sub">Add, edit or retire a product. Save drafts here, then publish to send it live.</p>
+            </div>
+            <button class="admin-btn admin-btn-primary" type="button" data-add-product>+ Add a product</button>
+          </div>
+
+          <div class="products-toolbar">
+            <label class="admin-search">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+              <input type="search" id="productSearch" placeholder="Search products, categories…" autocomplete="off" />
+            </label>
+            <span class="products-count" id="productsCount">0 products</span>
+          </div>
+          <div class="product-admin-list" id="productAdminList"></div>
+          <div class="admin-empty" id="productAdminEmpty" hidden>
+            <h3>No products match.</h3>
+            <p>Try a different word, or add something new to the shelf.</p>
+            <button class="admin-btn admin-btn-ghost" type="button" data-add-product>+ Add a product</button>
+          </div>
+        </section>
+
+        <section class="admin-view" id="view-store" aria-labelledby="storeHeading">
+          <div class="view-head">
+            <div>
+              <p class="admin-kicker">Storefront</p>
+              <h2 id="storeHeading">The <em>details.</em></h2>
+              <p class="view-sub">Payments, shipping and the words customers see. Changes are saved as a draft.</p>
+            </div>
+            <button class="admin-btn admin-btn-primary" type="button" id="saveSettings">Save changes</button>
+          </div>
+          <div id="settingsRoot"></div>
+        </section>
+
+        <section class="admin-view" id="view-publish" aria-labelledby="publishHeading">
+          <div class="view-head">
+            <div>
+              <p class="admin-kicker">Publish</p>
+              <h2 id="publishHeading">Send it <em>live.</em></h2>
+              <p class="view-sub">Publishing commits the catalogue and any new photos to GitHub. The website and app update automatically.</p>
+            </div>
+          </div>
+
+          <div class="publish-grid">
+            <section class="admin-card">
+              <div class="admin-card-head">
+                <div><p class="admin-kicker">Connection</p><h3>Your GitHub repository</h3></div>
+                <span class="connection-pill" id="connectionPill">Not connected</span>
+              </div>
+              <p class="card-copy">Use a fine-grained GitHub token with <strong>Contents: read and write</strong> access to this repository. The token is stored only in this browser and is never written into the public catalogue.</p>
+              <div class="settings-grid">
+                <label class="admin-field"><span>Repository owner</span><input type="text" id="ghOwner" autocomplete="off" placeholder="proudcat8" /></label>
+                <label class="admin-field"><span>Repository name</span><input type="text" id="ghRepo" autocomplete="off" placeholder="AayuAvurveda" /></label>
+                <label class="admin-field"><span>Branch</span><input type="text" id="ghBranch" autocomplete="off" placeholder="main" /></label>
+                <label class="admin-field"><span>Site folder</span><input type="text" id="ghBase" autocomplete="off" placeholder="web" /></label>
+                <label class="admin-field is-full"><span>Fine-grained access token</span><input type="password" id="ghToken" autocomplete="off" placeholder="github_pat_…" /></label>
+              </div>
+              <div class="inline-actions">
+                <button class="admin-btn admin-btn-primary" type="button" id="testConnection">Test connection</button>
+                <button class="admin-btn admin-btn-ghost" type="button" id="saveConnection">Save connection</button>
+                <button class="admin-btn admin-btn-quiet" type="button" id="clearConnection">Forget token</button>
+              </div>
+              <p class="connection-note" id="connectionNote">Not tested yet.</p>
+            </section>
+
+            <section class="admin-card publish-status-card">
+              <div class="admin-card-head">
+                <div><p class="admin-kicker">This draft</p><h3>Ready to go?</h3></div>
+              </div>
+              <div class="publish-summary" id="publishSummary"></div>
+              <button class="admin-btn admin-btn-primary admin-btn-block" type="button" id="publishNow">Publish catalogue</button>
+              <p class="publish-hint">GitHub Pages usually updates in 30–60 seconds. The Android app loads the same website, so it updates too.</p>
+              <div class="publish-result" id="publishResult" hidden></div>
+            </section>
+          </div>
+
+          <section class="admin-card">
+            <div class="admin-card-head">
+              <div><p class="admin-kicker">How it works</p><h3>The publishing flow</h3></div>
+            </div>
+            <div class="flow-grid">
+              <div><span>01</span><strong>Save changes</strong><p>Edit products and settings. Every change is held in this browser.</p></div>
+              <div><span>02</span><strong>Publish</strong><p>New photos are uploaded, then the catalogue is committed to GitHub.</p></div>
+              <div><span>03</span><strong>Pages rebuilds</strong><p>The workflow deploys the site. The app shows the new shelf automatically.</p></div>
+            </div>
+          </section>
+        </section>
+
+        <section class="admin-view" id="view-guide" aria-labelledby="guideHeading">
+          <div class="view-head">
+            <div>
+              <p class="admin-kicker">Staff guide</p>
+              <h2 id="guideHeading">A little <em>handbook.</em></h2>
+              <p class="view-sub">The practical bits: payments, packing, publishing and the things we don’t do.</p>
+            </div>
+          </div>
+
+          <div class="guide-grid">
+            <article class="admin-card guide-card">
+              <span class="guide-num">01</span>
+              <h3>First-time setup</h3>
+              <ol>
+                <li>Open <strong>Store settings</strong> and add your receiving <strong>UPI ID</strong>, payee name and WhatsApp number.</li>
+                <li>Check the shipping zones, free-shipping threshold and donation wording.</li>
+                <li>Change the studio password under <strong>Security</strong>.</li>
+                <li>Connect GitHub under <strong>Publish</strong>, test the connection and publish once.</li>
+                <li>Place a small test order yourself before sharing the shop.</li>
+              </ol>
+            </article>
+
+            <article class="admin-card guide-card">
+              <span class="guide-num">02</span>
+              <h3>Taking payment</h3>
+              <ol>
+                <li>The customer sees a UPI QR and a “Open UPI app” button with the exact total already filled in.</li>
+                <li>They pay, then send the order to your WhatsApp with the reference.</li>
+                <li>Verify the amount and reference in your bank or UPI app.</li>
+                <li>Reply to confirm, pack, and share tracking details.</li>
+              </ol>
+              <p class="guide-note">There is no gateway and no auto-verification. This is intentional: the money comes directly to your UPI ID. Never ask a customer to type an amount manually.</p>
+            </article>
+
+            <article class="admin-card guide-card">
+              <span class="guide-num">03</span>
+              <h3>Shipping, simply</h3>
+              <ol>
+                <li>Shipping is calculated from the destination zone plus parcel weight.</li>
+                <li>Each product has a shipping weight in grams. The site adds packaging weight.</li>
+                <li>Orders above the free-shipping threshold ship free automatically.</li>
+                <li>Pack within 1–2 working days. Share tracking on WhatsApp.</li>
+              </ol>
+            </article>
+
+            <article class="admin-card guide-card">
+              <span class="guide-num">04</span>
+              <h3>What stays honest</h3>
+              <ul>
+                <li>No medical claims. Use “traditionally used for” language.</li>
+                <li>Do not promise cures, weight loss or instant results.</li>
+                <li>Keep the safety note on every product page.</li>
+                <li>If stock runs out, set it to 0. The shop shows “Sold out” automatically.</li>
+                <li>Donations are optional and must never be preselected.</li>
+              </ul>
+            </article>
+
+            <article class="admin-card guide-card">
+              <span class="guide-num">05</span>
+              <h3>When something goes wrong</h3>
+              <ul>
+                <li><strong>Publish fails:</strong> check that the token has Contents write access and hasn’t expired.</li>
+                <li><strong>Wrong photo:</strong> edit the product, remove the image and upload a new one, then publish.</li>
+                <li><strong>Site not updating:</strong> wait a minute, then check the Pages workflow on GitHub.</li>
+                <li><strong>Payment not showing:</strong> confirm the UPI ID is saved and published, then hard-refresh the checkout.</li>
+              </ul>
+            </article>
+
+            <article class="admin-card guide-card">
+              <span class="guide-num">06</span>
+              <h3>Privacy &amp; access</h3>
+              <ul>
+                <li>This studio URL is not linked from the public site and is marked noindex.</li>
+                <li>The password gate hides the interface. The real protection is your GitHub token.</li>
+                <li>Do not use the studio on a shared computer without locking it afterwards.</li>
+                <li>Use a long, unique studio password. Changing it does not log out other browsers holding an old token.</li>
+                <li>Orders are only known to you when a customer sends them via WhatsApp or email.</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <div class="admin-modal" id="productModal" hidden>
+      <div class="admin-modal-scrim" data-close-modal></div>
+      <div class="admin-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="productModalTitle">
+        <header class="modal-head">
+          <div>
+            <p class="admin-kicker" id="productModalKicker">Product</p>
+            <h2 id="productModalTitle">Edit product</h2>
+          </div>
+          <button class="modal-close" type="button" data-close-modal aria-label="Close editor">×</button>
+        </header>
+        <form id="productForm" class="modal-body">
+          <input type="hidden" id="productId" />
+          <div class="product-form-grid">
+            <div class="product-form-main">
+              <div class="settings-grid">
+                <label class="admin-field is-full"><span>Product name *</span><input type="text" id="pName" required maxlength="70" /></label>
+                <label class="admin-field"><span>URL slug *</span><input type="text" id="pSlug" required pattern="[a-z0-9\-]+" /></label>
+                <label class="admin-field"><span>Category *</span><input type="text" id="pCategory" list="categoryOptions" required /><datalist id="categoryOptions"></datalist></label>
+                <label class="admin-field"><span>Price (₹) *</span><input type="number" id="pPrice" min="0" step="1" required /></label>
+                <label class="admin-field"><span>Compare-at price (₹)</span><input type="number" id="pCompare" min="0" step="1" /></label>
+                <label class="admin-field"><span>Size label</span><input type="text" id="pSize" placeholder="30 ml / 60 capsules" maxlength="30" /></label>
+                <label class="admin-field"><span>Shipping weight (g) *</span><input type="number" id="pWeight" min="0" step="1" required /></label>
+                <label class="admin-field"><span>Stock *</span><input type="number" id="pStock" min="0" step="1" required /></label>
+                <label class="admin-field"><span>Badge</span><input type="text" id="pBadge" placeholder="Bestseller / New / Limited" maxlength="24" /></label>
+              </div>
+
+              <label class="admin-check"><input type="checkbox" id="pFeatured" /> <span>Feature on the home page</span></label>
+
+              <label class="admin-field"><span>Short description * <small>One or two lines, shown on cards.</small></span><textarea id="pShort" rows="3" maxlength="180" required></textarea></label>
+              <label class="admin-field"><span>Full description</span><textarea id="pDescription" rows="5"></textarea></label>
+              <label class="admin-field"><span>Benefits <small>One per line.</small></span><textarea id="pBenefits" rows="4"></textarea></label>
+              <div class="settings-grid">
+                <label class="admin-field is-full"><span>Ingredients</span><textarea id="pIngredients" rows="3"></textarea></label>
+                <label class="admin-field is-full"><span>How to use</span><textarea id="pUsage" rows="3"></textarea></label>
+                <label class="admin-field is-full"><span>Safety / good to know</span><textarea id="pSafety" rows="3"></textarea></label>
+                <label class="admin-field is-full"><span>Search tags <small>Comma separated, never shown.</small></span><input type="text" id="pTags" /></label>
+              </div>
+            </div>
+
+            <aside class="product-form-side">
+              <div class="image-editor">
+                <p class="admin-kicker">Product image</p>
+                <div class="image-preview" id="imagePreview"><span>No image yet</span></div>
+                <label class="admin-btn admin-btn-ghost admin-btn-block admin-file-btn">
+                  Upload a photo
+                  <input type="file" id="pImageFile" accept="image/*" hidden />
+                </label>
+                <p class="image-hint">Square works best. Photos are resized to 1400px and compressed before publishing.</p>
+                <label class="admin-field"><span>Or image path / URL</span><input type="text" id="pImage" placeholder="assets/products/…" /></label>
+                <button class="admin-btn admin-btn-quiet admin-btn-block" type="button" id="removeImage">Remove image</button>
+              </div>
+              <div class="product-form-preview">
+                <p class="admin-kicker">Preview</p>
+                <div class="mini-product">
+                  <div class="mini-product-image" id="miniImage"><span>Image</span></div>
+                  <div><small id="miniCategory">Category</small><strong id="miniName">Product name</strong><span id="miniPrice">₹0</span></div>
+                </div>
+              </div>
+            </aside>
+          </div>
+          <footer class="modal-foot">
+            <button class="admin-btn admin-btn-quiet admin-btn-danger" type="button" id="deleteProduct">Delete product</button>
+            <div class="modal-foot-actions">
+              <button class="admin-btn admin-btn-ghost" type="button" data-close-modal>Cancel</button>
+              <button class="admin-btn admin-btn-primary" type="submit">Save draft</button>
+            </div>
+          </footer>
+        </form>
+      </div>
+    </div>
+
+    <div class="admin-toast-host" id="adminToastHost" aria-live="polite"></div>
+  </div>
+
+  <script src="../assets/vendor/qrcode.js" defer></script>
+  <script src="admin.js" defer></script>
+</body>
+</html>

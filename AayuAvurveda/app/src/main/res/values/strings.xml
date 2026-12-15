@@ -27,4 +27,7 @@
     <string name="favorite">Save</string>
     <string name="favorites">Favorites</string>
     <string name="empty_herbs">No herbs match your search yet.\nTry another word or category.</string>
+    <string name="offline_title">The shelf is offline.</string>
+    <string name="offline_body">We couldn’t reach the live apothecary. Check your connection and try again — your basket is safe on this device.</string>
+    <string name="retry">Try again</string>
 </resources>

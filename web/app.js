@@ -500,82 +500,6 @@ function persistSaved(set) {
   }
 }
 
-/* ---------- Theme ---------- */
-
-const themeToggle = $("#themeToggle");
-const root = document.documentElement;
-
-function applyTheme(theme) {
-  root.dataset.theme = theme;
-  if (themeToggle) {
-    themeToggle.setAttribute(
-      "aria-label",
-      theme === "dark" ? "Switch to light theme" : "Switch to dark theme"
-    );
-    themeToggle.title = theme === "dark" ? "Switch to light theme" : "Switch to dark theme";
-  }
-  const meta = document.querySelector('meta[name="theme-color"]');
-  if (meta) meta.setAttribute("content", theme === "dark" ? "#0d1711" : "#143C2B");
-}
-
-(function initTheme() {
-  let stored = null;
-  try {
-    stored = localStorage.getItem("aayuTheme");
-  } catch {
-    /* no-op */
-  }
-  const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-  applyTheme(stored || (prefersDark ? "dark" : "light"));
-})();
-
-if (themeToggle) {
-  themeToggle.addEventListener("click", () => {
-    const next = root.dataset.theme === "dark" ? "light" : "dark";
-    applyTheme(next);
-    try {
-      localStorage.setItem("aayuTheme", next);
-    } catch {
-      /* no-op */
-    }
-  });
-}
-
-/* ---------- Header & mobile nav ---------- */
-
-const header = $("#siteHeader");
-const menuToggle = $("#menuToggle");
-const primaryNav = $("#primaryNav");
-
-function closeMenu() {
-  if (!primaryNav || !menuToggle) return;
-  primaryNav.classList.remove("is-open");
-  document.body.classList.remove("menu-open");
-  menuToggle.setAttribute("aria-expanded", "false");
-  menuToggle.setAttribute("aria-label", "Open menu");
-}
-
-if (menuToggle && primaryNav) {
-  menuToggle.addEventListener("click", () => {
-    const isOpen = primaryNav.classList.toggle("is-open");
-    document.body.classList.toggle("menu-open", isOpen);
-    menuToggle.setAttribute("aria-expanded", String(isOpen));
-    menuToggle.setAttribute("aria-label", isOpen ? "Close menu" : "Open menu");
-  });
-  $$("a", primaryNav).forEach((link) => link.addEventListener("click", closeMenu));
-  document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape") closeMenu();
-  });
-}
-
-window.addEventListener(
-  "scroll",
-  () => {
-    if (header) header.classList.toggle("scrolled", window.scrollY > 12);
-  },
-  { passive: true }
-);
-
 /* ---------- Herb library ---------- */
 
 const herbGrid = $("#herbGrid");
@@ -918,8 +842,6 @@ function bindQuizButtons() {
         quizState.answers = [];
         quizState.result = null;
         renderQuizQuestion();
-      } else if (action === "explore") {
-        closeMenu();
       }
     });
   });
@@ -972,7 +894,3 @@ if (year) year.textContent = String(new Date().getFullYear());
 // Re-observe content injected after the initial pass (rhythm cards).
 window.setTimeout(observeReveals, 50);
 
-// Keep the nav tidy if the viewport grows while the mobile menu is open.
-window.addEventListener("resize", () => {
-  if (window.innerWidth > 900) closeMenu();
-});

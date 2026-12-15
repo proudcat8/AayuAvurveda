@@ -1,0 +1,338 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-15T00:00:00.000Z",
+  "settings": {
+    "storeName": "Aayu Avurveda",
+    "announcement": "Free shipping on orders over ₹999 · Small-batch, made in India",
+    "upiId": "",
+    "upiName": "Aayu Avurveda",
+    "whatsapp": "",
+    "supportEmail": "",
+    "instagram": "",
+    "freeShippingThreshold": 999,
+    "packagingWeight": 120,
+    "shippingZones": [
+      {
+        "id": "south",
+        "label": "South India",
+        "states": [
+          "Andhra Pradesh",
+          "Karnataka",
+          "Kerala",
+          "Tamil Nadu",
+          "Telangana",
+          "Goa",
+          "Puducherry",
+          "Lakshadweep"
+        ],
+        "base": 49,
+        "per500": 12,
+        "minDays": 2,
+        "maxDays": 4
+      },
+      {
+        "id": "west",
+        "label": "West & Central India",
+        "states": [
+          "Gujarat",
+          "Maharashtra",
+          "Madhya Pradesh",
+          "Chhattisgarh",
+          "Rajasthan",
+          "Dadra and Nagar Haveli and Daman and Diu"
+        ],
+        "base": 59,
+        "per500": 14,
+        "minDays": 3,
+        "maxDays": 5
+      },
+      {
+        "id": "north",
+        "label": "North India",
+        "states": [
+          "Delhi",
+          "Haryana",
+          "Himachal Pradesh",
+          "Jammu and Kashmir",
+          "Ladakh",
+          "Punjab",
+          "Uttar Pradesh",
+          "Uttarakhand",
+          "Chandigarh"
+        ],
+        "base": 69,
+        "per500": 16,
+        "minDays": 4,
+        "maxDays": 6
+      },
+      {
+        "id": "east",
+        "label": "East & North-East India",
+        "states": [
+          "Assam",
+          "Bihar",
+          "Jharkhand",
+          "Odisha",
+          "West Bengal",
+          "Arunachal Pradesh",
+          "Manipur",
+          "Meghalaya",
+          "Mizoram",
+          "Nagaland",
+          "Sikkim",
+          "Tripura",
+          "Andaman and Nicobar Islands"
+        ],
+        "base": 79,
+        "per500": 18,
+        "minDays": 5,
+        "maxDays": 8
+      }
+    ],
+    "donationsEnabled": true,
+    "donationPresets": [
+      49,
+      99,
+      249
+    ],
+    "donationNote": "Add a little to help keep our Ayurvedic education free for everyone.",
+    "adminPasswordHash": "1f338b86c5265bda73a5db4c071bc66bd06b45761ab77937d2e2a7072b0ad5c4",
+    "lowStockThreshold": 10,
+    "orderPrefix": "AAYU"
+  },
+  "products": [
+    {
+      "id": "tulsi-drops",
+      "name": "Tulsi Drops",
+      "category": "Immunity",
+      "price": 349,
+      "compareAt": 399,
+      "weight": 180,
+      "size": "30 ml",
+      "image": "assets/products/tulsi-drops.svg",
+      "badge": "Bestseller",
+      "featured": true,
+      "stock": 42,
+      "short": "A daily drop of tulsi — the queen of herbs — for steadier mornings and seasonal resilience.",
+      "description": "Tulsi, or holy basil, has been tended in Indian courtyards for centuries. Our small-batch drops capture its peppery, clove-like warmth in a simple alcohol-free tincture. A quiet ritual for the change of seasons.",
+      "benefits": [
+        "Traditionally used to support everyday immunity",
+        "Helps the body adapt to seasonal change",
+        "A grounding, aromatic addition to your morning water"
+      ],
+      "ingredients": "Tulsi leaf extract (Ocimum tenuiflorum), purified water, vegetable glycerine. No added sugar, colours or preservatives.",
+      "usage": "Add 2–3 drops to a glass of water or tea, once or twice a day. Best taken after food.",
+      "safety": "Consult a practitioner before use during pregnancy, breastfeeding or alongside medication. Not a substitute for medical care.",
+      "tags": "immunity seasonal stress morning"
+    },
+    {
+      "id": "ashwagandha-capsules",
+      "name": "Ashwagandha Capsules",
+      "category": "Calm & Sleep",
+      "price": 499,
+      "compareAt": 599,
+      "weight": 220,
+      "size": "60 capsules",
+      "image": "assets/products/ashwagandha-capsules.svg",
+      "badge": "Bestseller",
+      "featured": true,
+      "stock": 28,
+      "short": "The grounding root of Ayurveda, for days that ask a little more of you.",
+      "description": "Ashwagandha is the classic rasayana — a restorative herb used to steady the mind and body. We grind the root slowly and fill it into plant-based capsules, with nothing to hide behind.",
+      "benefits": [
+        "Traditionally used to support calm and restful sleep",
+        "Helps the body cope with everyday stress",
+        "A nourishing tonic for tired, scattered days"
+      ],
+      "ingredients": "Organic ashwagandha root powder (Withania somnifera), plant cellulose capsule.",
+      "usage": "Take 1 capsule with warm water after dinner, or as advised by your practitioner. Do not exceed 2 capsules a day.",
+      "safety": "Avoid during pregnancy. May increase thyroid activity — speak to your doctor if you have a thyroid condition or take sedatives.",
+      "tags": "sleep stress calm evening root"
+    },
+    {
+      "id": "turmeric-latte",
+      "name": "Turmeric Latte",
+      "category": "Rituals",
+      "price": 449,
+      "weight": 240,
+      "size": "150 g",
+      "image": "assets/products/turmeric-latte.svg",
+      "badge": "New",
+      "featured": true,
+      "stock": 35,
+      "short": "A golden, gently spiced blend for the slow part of the day.",
+      "description": "Lakadong turmeric, black pepper and a whisper of cardamom — everything you need for a warming cup. Stir into hot milk or a plant-based alternative and let the evening arrive.",
+      "benefits": [
+        "A comforting caffeine-free evening ritual",
+        "Traditionally taken to support digestion",
+        "Made with high-curcumin Lakadong turmeric"
+      ],
+      "ingredients": "Lakadong turmeric, black pepper, cardamom, cinnamon, ginger. No added sugar.",
+      "usage": "Whisk 1 teaspoon into 200 ml warm milk or plant milk. Simmer gently for 2 minutes, sweeten if you like.",
+      "safety": "Contains black pepper. Consult a practitioner if you take blood-thinning medication or have gallstones.",
+      "tags": "ritual evening golden milk digestion"
+    },
+    {
+      "id": "amla-juice",
+      "name": "Amla Juice",
+      "category": "Vitality",
+      "price": 299,
+      "weight": 620,
+      "size": "500 ml",
+      "image": "assets/products/amla-juice.svg",
+      "badge": "",
+      "featured": false,
+      "stock": 31,
+      "short": "Cold-pressed amla, bright and astringent — a traditional daily tonic.",
+      "description": "Amla is one of the richest natural sources of vitamin C. Our juice is pressed from whole fruits and kept unpasteurised, so it tastes alive: tart, green and a little wild.",
+      "benefits": [
+        "A traditional source of vitamin C",
+        "Supports everyday vitality and digestion",
+        "A bright, astringent addition to your morning"
+      ],
+      "ingredients": "Cold-pressed amla juice (Phyllanthus emblica). Nothing added.",
+      "usage": "Mix 20–30 ml with 100 ml water, once daily before breakfast. Refrigerate after opening and use within 15 days.",
+      "safety": "Naturally acidic — dilute well. Consult a practitioner if you have gastritis or take medication for acidity.",
+      "tags": "energy vitamin c morning juice vitality"
+    },
+    {
+      "id": "neem-cleanser",
+      "name": "Neem Cleanser",
+      "category": "Skin & Hair",
+      "price": 399,
+      "weight": 180,
+      "size": "100 ml",
+      "image": "assets/products/neem-cleanser.svg",
+      "badge": "",
+      "featured": false,
+      "stock": 22,
+      "short": "A gentle, low-foam wash with neem and green clay for clarity without tightness.",
+      "description": "Neem has been used in Indian skincare for its clarifying properties for generations. We pair it with kaolin clay and aloe in a soft gel cleanser that leaves skin calm, not stripped.",
+      "benefits": [
+        "Gently lifts oil and daily grime",
+        "Traditionally used to clarify blemish-prone skin",
+        "Aloe and glycerine keep skin comfortable"
+      ],
+      "ingredients": "Neem leaf extract, kaolin clay, aloe vera, vegetable glycerine, coco-glucoside, sodium benzoate.",
+      "usage": "Massage onto damp skin morning and evening, then rinse with lukewarm water. Follow with moisturiser.",
+      "safety": "Patch test before first use. Discontinue if irritation occurs. For external use only.",
+      "tags": "skin face cleanser oily neem"
+    },
+    {
+      "id": "brahmi-hair-oil",
+      "name": "Brahmi Hair Oil",
+      "category": "Skin & Hair",
+      "price": 549,
+      "compareAt": 649,
+      "weight": 220,
+      "size": "100 ml",
+      "image": "assets/products/brahmi-hair-oil.svg",
+      "badge": "Bestseller",
+      "featured": true,
+      "stock": 19,
+      "short": "A slow-infused scalp oil with brahmi and bhringraj, for Sunday evenings.",
+      "description": "We infuse sesame oil with brahmi, bhringraj and amla over a low flame, then let it rest for a week. The result is a deep green, earthy oil made for unhurried scalp massage.",
+      "benefits": [
+        "Traditionally used to nourish the scalp",
+        "Supports stronger-looking hair over time",
+        "A calming weekly self-care ritual"
+      ],
+      "ingredients": "Sesame oil, brahmi (Bacopa monnieri), bhringraj, amla, vitamin E.",
+      "usage": "Warm a small amount, massage into the scalp for 5 minutes, leave for 30 minutes or overnight, then wash out.",
+      "safety": "Patch test first. Avoid if you have a sensitive scalp or nut allergy. For external use only.",
+      "tags": "hair scalp oil brahmi weekly ritual"
+    },
+    {
+      "id": "triphala-tablets",
+      "name": "Triphala Tablets",
+      "category": "Digestion",
+      "price": 329,
+      "weight": 180,
+      "size": "60 tablets",
+      "image": "assets/products/triphala-tablets.svg",
+      "badge": "",
+      "featured": false,
+      "stock": 40,
+      "short": "The three-fruit classic — a gentle, traditional digestive support.",
+      "description": "Triphala means 'three fruits': amla, bibhitaki and haritaki. Taken together, they are one of Ayurveda's most trusted digestive formulas. We press them into easy-to-take tablets with no fillers.",
+      "benefits": [
+        "Traditionally used to support regular digestion",
+        "A gentle source of antioxidants",
+        "Helps maintain a comfortable gut"
+      ],
+      "ingredients": "Amla, bibhitaki and haritaki fruit powders (equal parts), plant cellulose.",
+      "usage": "Take 1–2 tablets with warm water after dinner, or as advised by your practitioner.",
+      "safety": "Do not take during pregnancy or with chronic diarrhoea. May interact with medication — ask your doctor.",
+      "tags": "digestion gut evening herbal"
+    },
+    {
+      "id": "fennel-tea",
+      "name": "Fennel Digestive Tea",
+      "category": "Digestion",
+      "price": 249,
+      "weight": 170,
+      "size": "100 g",
+      "image": "assets/products/fennel-tea.svg",
+      "badge": "",
+      "featured": false,
+      "stock": 48,
+      "short": "Whole fennel, cardamom and a little ginger — for after-dinner quiet.",
+      "description": "A light, naturally sweet after-meal tea. We use whole fennel seeds so the volatile oils stay intact, with green cardamom and a lift of ginger.",
+      "benefits": [
+        "Traditionally enjoyed after meals",
+        "Fennel is valued for settling digestion",
+        "Naturally caffeine-free"
+      ],
+      "ingredients": "Fennel seed, green cardamom, ginger, licorice root.",
+      "usage": "Steep 1 teaspoon in 250 ml hot water for 4–5 minutes. One cup after lunch or dinner.",
+      "safety": "Contains licorice — avoid with high blood pressure or if you take diuretics. Not for long-term daily use.",
+      "tags": "tea digestion after dinner fennel caffeine free"
+    },
+    {
+      "id": "shatavari-powder",
+      "name": "Shatavari Powder",
+      "category": "Vitality",
+      "price": 399,
+      "weight": 160,
+      "size": "100 g",
+      "image": "assets/products/shatavari-powder.svg",
+      "badge": "",
+      "featured": false,
+      "stock": 26,
+      "short": "A nourishing root for the seasons that ask for more support.",
+      "description": "Shatavari is a classic women's rasayana, valued in Ayurveda for its nourishing, cooling nature. Our root powder is finely milled and unsweetened, ready for warm milk or smoothies.",
+      "benefits": [
+        "Traditionally used to nourish and restore",
+        "A cooling, grounding daily tonic",
+        "Supports a steady sense of vitality"
+      ],
+      "ingredients": "Shatavari root powder (Asparagus racemosus). Nothing added.",
+      "usage": "Stir 1 teaspoon into warm milk or water, once daily. Start with half a teaspoon to test tolerance.",
+      "safety": "Consult a practitioner during pregnancy, breastfeeding, or if you have a hormonal condition.",
+      "tags": "women vitality powder nourish"
+    },
+    {
+      "id": "saffron-face-mist",
+      "name": "Saffron Face Mist",
+      "category": "Skin & Hair",
+      "price": 599,
+      "weight": 140,
+      "size": "50 ml",
+      "image": "assets/products/saffron-face-mist.svg",
+      "badge": "Limited",
+      "featured": false,
+      "stock": 14,
+      "short": "A fine, hydrating mist with saffron and rose — a mid-day exhale for skin.",
+      "description": "Kashmiri saffron and rose water in a light, fast-absorbing mist. Spritz over bare skin or makeup to lift hydration and spirits. The glass bottle is refillable.",
+      "benefits": [
+        "A moment of hydration for tired skin",
+        "Rose water soothes and refreshes",
+        "A portable pause in a long day"
+      ],
+      "ingredients": "Rose water, saffron extract, aloe vera, glycerine, sodium benzoate.",
+      "usage": "Shake gently, close eyes and mist 20 cm from the face. Use morning, afternoon or after travel.",
+      "safety": "For external use only. Patch test if you have sensitive skin. Avoid contact with eyes.",
+      "tags": "skin face mist saffron rose hydration"
+    }
+  ]
+}

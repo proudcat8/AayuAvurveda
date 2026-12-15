@@ -6,15 +6,16 @@
         <item name="colorSecondary">@color/earth_accent</item>
         <item name="colorSecondaryVariant">@color/earth_accent</item>
         <item name="colorOnSecondary">@color/white</item>
-        <item name="android:statusBarColor">@color/green_dark</item>
-        <item name="android:navigationBarColor">@color/white</item>
+        <item name="android:statusBarColor">@color/leaf_bg</item>
+        <item name="android:navigationBarColor">@color/leaf_bg</item>
         <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowLightStatusBar">true</item>
         <item name="android:windowBackground">@color/leaf_bg</item>
         <item name="android:fontFamily">sans</item>
     </style>
 
     <style name="Theme.AayuAvurveda.Splash" parent="Theme.AayuAvurveda">
-        <item name="android:statusBarColor">@color/green_dark</item>
+        <item name="android:statusBarColor">@color/leaf_bg</item>
         <item name="android:windowBackground">@color/leaf_bg</item>
     </style>
 
